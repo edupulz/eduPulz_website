@@ -1,0 +1,1322 @@
+/* ==========================================================================
+   eduPulz – Best School Management Software (Best School ERP) Page Styles
+   Extends style.css design tokens, fonts, colors, shadows, and animations.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. HERO SECTION
+   -------------------------------------------------------------------------- */
+.erp-hero-section {
+  position: relative;
+  padding-top: calc(var(--header-height) + clamp(36px, 4.8vw, 68px));
+  padding-bottom: clamp(52px, 6vw, 84px);
+  background:
+    radial-gradient(88% 58% at 50% 100%, rgba(124, 179, 245, 0.44) 0%, rgba(173, 211, 250, 0.24) 44%, rgba(255, 255, 255, 0) 80%),
+    linear-gradient(180deg, #FFFFFF 0%, #F5F9FF 56%, #E3EFFD 100%);
+  overflow: hidden;
+}
+
+.erp-hero-inner {
+  position: relative;
+  z-index: 1;
+  text-align: left;
+}
+
+.erp-breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(50, 82, 152, 0.14);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  margin-bottom: 20px;
+}
+
+.erp-breadcrumb a {
+  color: var(--brand-blue);
+  transition: color 0.2s ease;
+}
+
+.erp-breadcrumb a:hover {
+  color: var(--brand-accent);
+}
+
+.erp-hero-title {
+  font-size: clamp(2.3rem, 4.3vw, 3.7rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.036em;
+  color: var(--ink-navy);
+  max-width: 780px;
+  margin-bottom: 20px;
+  text-wrap: balance;
+}
+
+.erp-hero-lead {
+  font-size: clamp(1.04rem, 1.32vw, 1.18rem);
+  line-height: 1.7;
+  color: var(--ink-body);
+  max-width: 700px;
+  margin-bottom: 26px;
+}
+
+.erp-hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+.erp-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border-radius: var(--radius-pill);
+  background: #FFFFFF;
+  border: 1px solid rgba(50, 82, 152, 0.15);
+  box-shadow: var(--shadow-sm);
+  font-family: var(--font-display);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--ink-heading);
+}
+
+.erp-hero-badge-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--brand-blue);
+}
+
+.erp-hero-badge-dot.is-accent {
+  background: var(--brand-accent);
+}
+
+/* --------------------------------------------------------------------------
+   2. SHARED SECTION RHYTHM & HEADERS
+   -------------------------------------------------------------------------- */
+.erp-section {
+  position: relative;
+  padding-block: clamp(52px, 6vw, 84px);
+  background: #FFFFFF;
+}
+
+.erp-section--tinted {
+  background: linear-gradient(180deg, #F8FAFE 0%, #FFFFFF 100%);
+}
+
+.erp-section--soft-blue {
+  background: linear-gradient(180deg, #F3F7FD 0%, #FFFFFF 100%);
+}
+
+.erp-section-head {
+  max-width: 760px;
+  margin-bottom: clamp(28px, 3.8vw, 46px);
+}
+
+.erp-section-head--center {
+  margin-inline: auto;
+  text-align: center;
+}
+
+/* --------------------------------------------------------------------------
+   3. SECTION 1 – WHY INDIAN SCHOOLS NEED A MODERN ERP + IMPACTS
+   -------------------------------------------------------------------------- */
+.erp-evolution-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  align-items: start;
+  gap: clamp(32px, 4.5vw, 60px);
+}
+
+.erp-evolution-copy p {
+  font-size: 1.03rem;
+  line-height: 1.74;
+  color: var(--ink-body);
+}
+
+.erp-evolution-copy p + p {
+  margin-top: 16px;
+}
+
+.erp-impacts-card {
+  padding: 28px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(155deg, #F3F7FD 0%, #FFFFFF 100%);
+  border: 1px solid rgba(50, 82, 152, 0.14);
+  box-shadow: var(--shadow-md);
+}
+
+.erp-impacts-title {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  font-weight: 800;
+  color: var(--ink-navy);
+  margin-bottom: 18px;
+}
+
+.erp-impacts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.erp-impact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px;
+  border-radius: 16px;
+  background: #FFFFFF;
+  border: 1px solid rgba(50, 82, 152, 0.11);
+  box-shadow: var(--shadow-xs);
+}
+
+.erp-impact-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--brand-blue-wash);
+  color: var(--brand-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.erp-impact-icon.is-accent {
+  background: var(--brand-accent-soft);
+  color: var(--brand-accent);
+}
+
+.erp-impact-icon.is-green {
+  background: var(--status-green-bg);
+  color: var(--status-green);
+}
+
+.erp-impact-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.erp-impact-item strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--ink-navy);
+  margin-bottom: 4px;
+}
+
+.erp-impact-item p {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--ink-body);
+}
+
+/* --------------------------------------------------------------------------
+   4. SECTION 2 – BUYER'S CHECKLIST (2-COL + VERTICAL WALLET CARD STACK)
+   -------------------------------------------------------------------------- */
+.erp-buyer-split {
+  display: grid;
+  grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr);
+  align-items: center;
+  gap: clamp(36px, 5vw, 72px);
+}
+
+.erp-wallet-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 26px;
+}
+
+.erp-wallet-nav-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 1px solid rgba(50, 82, 152, 0.16);
+  box-shadow: var(--shadow-sm);
+  color: var(--ink-navy);
+  font-size: 1.05rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
+}
+
+.erp-wallet-nav-btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--brand-blue);
+  background: var(--brand-blue-soft);
+}
+
+.erp-wallet-counter {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--ink-navy);
+  min-width: 58px;
+  text-align: center;
+}
+
+.erp-wallet-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 108px 12px 136px;
+}
+
+.erp-wallet-stack {
+  position: relative;
+  width: 410px;
+  max-width: 100%;
+  height: 264px;
+}
+
+.erp-wallet-card {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px 24px 24px;
+  border-radius: 22px;
+  box-shadow:
+    0 18px 38px -12px rgba(15, 29, 64, 0.24),
+    0 4px 12px rgba(15, 29, 64, 0.09);
+  transition:
+    transform 0.48s var(--ease-out-expo),
+    opacity 0.36s ease,
+    box-shadow 0.36s ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Vertical Stacked Wallet Positions */
+.erp-wallet-card[data-wallet-pos="-2"] {
+  z-index: 3;
+  transform: translateY(-88px) scale(0.88);
+  opacity: 0.96;
+}
+
+.erp-wallet-card[data-wallet-pos="-1"] {
+  z-index: 4;
+  transform: translateY(-46px) scale(0.94);
+  opacity: 0.98;
+}
+
+.erp-wallet-card[data-wallet-pos="0"] {
+  z-index: 6;
+  transform: translateY(0px) scale(1);
+  opacity: 1;
+  cursor: default;
+  box-shadow:
+    0 28px 56px -14px rgba(15, 29, 64, 0.3),
+    0 8px 20px rgba(15, 29, 64, 0.12);
+}
+
+.erp-wallet-card[data-wallet-pos="1"] {
+  z-index: 5;
+  transform: translateY(46px) scale(0.94);
+  opacity: 0.98;
+}
+
+.erp-wallet-card[data-wallet-pos="2"] {
+  z-index: 4;
+  transform: translateY(86px) scale(0.88);
+  opacity: 0.96;
+}
+
+.erp-wallet-card[data-wallet-pos="3"] {
+  z-index: 3;
+  transform: translateY(120px) scale(0.82);
+  opacity: 0.92;
+}
+
+/* Card Color Themes */
+.erp-w-theme-cream {
+  background: linear-gradient(155deg, #FFFFFF 0%, #F1EFEA 100%);
+  color: var(--ink-navy);
+  border: 1px solid rgba(50, 82, 152, 0.14);
+}
+
+.erp-w-theme-coral {
+  background: linear-gradient(155deg, #E25444 0%, #C93323 100%);
+  color: #FFFFFF;
+}
+
+.erp-w-theme-blue {
+  background: linear-gradient(155deg, #3D62B0 0%, #26427E 100%);
+  color: #FFFFFF;
+}
+
+.erp-w-theme-emerald {
+  background: linear-gradient(155deg, #259B74 0%, #12805C 100%);
+  color: #FFFFFF;
+}
+
+.erp-w-theme-indigo {
+  background: linear-gradient(155deg, #7470D1 0%, #5854B8 100%);
+  color: #FFFFFF;
+}
+
+.erp-w-theme-sky {
+  background: linear-gradient(155deg, #79BAE8 0%, #5298CE 100%);
+  color: #FFFFFF;
+}
+
+.erp-w-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.erp-w-title-tag {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: inherit;
+  opacity: 0.92;
+}
+
+.erp-w-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.22);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.erp-w-theme-cream .erp-w-icon {
+  background: var(--brand-accent-soft);
+  color: var(--brand-accent);
+}
+
+.erp-w-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.erp-w-body h3 {
+  font-family: var(--font-display);
+  font-size: 1.62rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: inherit;
+  margin-bottom: 10px;
+}
+
+.erp-w-body p {
+  font-size: 1.04rem;
+  line-height: 1.56;
+  color: inherit;
+  opacity: 0.95;
+}
+
+.erp-w-theme-cream .erp-w-body p {
+  color: var(--ink-body);
+}
+
+/* --------------------------------------------------------------------------
+   5. SECTION 3 – CORE MODULES (SCROLL-DRIVEN CASCADING CARDS ON LEFT)
+   -------------------------------------------------------------------------- */
+.erp-mod-scroll-section {
+  position: relative;
+  background: linear-gradient(180deg, #FFFFFF 0%, #F4F7FC 50%, #FFFFFF 100%);
+  min-height: 250vh;
+}
+
+.erp-mod-sticky-wrap {
+  position: sticky;
+  top: var(--header-height);
+  min-height: calc(100vh - var(--header-height));
+  display: flex;
+  align-items: center;
+  padding-block: clamp(36px, 4.5vw, 58px);
+  overflow: hidden;
+}
+
+.erp-mod-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+  align-items: center;
+  gap: clamp(36px, 5vw, 72px);
+}
+
+.erp-mod-arc-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 86px 12px;
+}
+
+.erp-mod-arc {
+  position: relative;
+  width: 440px;
+  max-width: 100%;
+  height: 280px;
+}
+
+.erp-arc-card {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 24px 28px;
+  border-radius: 20px;
+  box-shadow:
+    0 24px 48px -14px rgba(13, 24, 46, 0.26),
+    0 6px 16px rgba(13, 24, 46, 0.1);
+  transition:
+    transform 0.55s var(--ease-out-expo),
+    opacity 0.42s ease,
+    box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+/* Cascading Tilted Arc Positions */
+.erp-arc-card[data-arc-pos="-2"] {
+  z-index: 2;
+  transform: translate(-34px, -138px) rotate(-11deg) scale(0.84);
+  opacity: 0.72;
+}
+
+.erp-arc-card[data-arc-pos="-1"] {
+  z-index: 4;
+  transform: translate(-18px, -74px) rotate(-6deg) scale(0.92);
+  opacity: 0.94;
+}
+
+.erp-arc-card[data-arc-pos="0"] {
+  z-index: 6;
+  transform: translate(0px, 0px) rotate(0deg) scale(1);
+  opacity: 1;
+  cursor: default;
+  box-shadow:
+    0 32px 64px -16px rgba(13, 24, 46, 0.34),
+    0 10px 24px rgba(13, 24, 46, 0.14);
+}
+
+.erp-arc-card[data-arc-pos="1"] {
+  z-index: 5;
+  transform: translate(-12px, 76px) rotate(6deg) scale(0.92);
+  opacity: 0.94;
+}
+
+.erp-arc-card[data-arc-pos="2"] {
+  z-index: 3;
+  transform: translate(-28px, 140px) rotate(11deg) scale(0.84);
+  opacity: 0.72;
+}
+
+.erp-arc-card[data-arc-pos="3"] {
+  z-index: 1;
+  transform: translate(-44px, 190px) rotate(15deg) scale(0.76);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Editorial Card Themes */
+.erp-arc-dark {
+  background: linear-gradient(155deg, #1E2430 0%, #121722 100%);
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.erp-arc-white {
+  background: #FFFFFF;
+  color: var(--ink-navy);
+  border: 1px solid rgba(50, 82, 152, 0.14);
+}
+
+.erp-arc-coral {
+  background: linear-gradient(155deg, #E24F3E 0%, #C83323 100%);
+  color: #FFFFFF;
+}
+
+.erp-arc-blue {
+  background: linear-gradient(155deg, #3D62B0 0%, #26427E 100%);
+  color: #FFFFFF;
+}
+
+.erp-arc-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 12px;
+  border-bottom: 1px solid currentColor;
+  border-bottom-color: rgba(255, 255, 255, 0.2);
+  font-family: var(--font-display);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  opacity: 0.88;
+}
+
+.erp-arc-white .erp-arc-head {
+  border-bottom-color: rgba(13, 24, 46, 0.12);
+}
+
+.erp-arc-body {
+  padding-block: 14px;
+}
+
+.erp-arc-body h3 {
+  font-family: var(--font-display);
+  font-size: 1.52rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.18;
+  color: inherit;
+  margin-bottom: 10px;
+}
+
+.erp-arc-body p {
+  font-size: 0.98rem;
+  line-height: 1.56;
+  color: inherit;
+  opacity: 0.92;
+}
+
+.erp-arc-white .erp-arc-body p {
+  color: var(--ink-body);
+}
+
+.erp-arc-foot {
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.erp-arc-white .erp-arc-foot {
+  border-top-color: rgba(13, 24, 46, 0.1);
+}
+
+.erp-arc-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: inherit;
+  transition: gap 0.2s ease, opacity 0.2s ease;
+}
+
+.erp-arc-white .erp-arc-link {
+  color: var(--brand-blue);
+}
+
+.erp-arc-link:hover {
+  gap: 10px;
+  opacity: 0.9;
+}
+
+/* Right Side Module Copy & Navigation Index */
+.erp-mod-copy {
+  max-width: 560px;
+}
+
+.erp-mod-nav {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 26px;
+}
+
+.erp-mod-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 14px;
+  border-radius: 12px;
+  background: #FFFFFF;
+  border: 1px solid rgba(50, 82, 152, 0.13);
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--ink-heading);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.22s ease, background-color 0.22s ease, color 0.22s ease, transform 0.22s ease;
+}
+
+.erp-mod-nav-item span {
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: var(--brand-blue);
+}
+
+.erp-mod-nav-item:hover {
+  border-color: rgba(50, 82, 152, 0.32);
+  transform: translateY(-2px);
+}
+
+.erp-mod-nav-item.is-active {
+  background: var(--brand-blue);
+  border-color: var(--brand-blue);
+  color: #FFFFFF;
+  box-shadow: 0 8px 18px -4px rgba(50, 82, 152, 0.35);
+}
+
+.erp-mod-nav-item.is-active span {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* --------------------------------------------------------------------------
+   6. SECTION 4 – COMPARATIVE ANALYSIS TABLE
+   -------------------------------------------------------------------------- */
+.erp-compare-wrap {
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(50, 82, 152, 0.15);
+  background: #FFFFFF;
+  box-shadow: var(--shadow-md);
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.erp-compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 680px;
+}
+
+.erp-compare-table thead th {
+  padding: 18px 22px;
+  text-align: left;
+  font-family: var(--font-display);
+  font-size: 0.86rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: #F4F8FE;
+  color: var(--ink-navy);
+  border-bottom: 1px solid rgba(50, 82, 152, 0.14);
+}
+
+.erp-compare-table thead th.is-edupulz {
+  background: linear-gradient(135deg, var(--brand-blue) 0%, #26427E 100%);
+  color: #FFFFFF;
+}
+
+.erp-compare-table tbody td {
+  padding: 17px 22px;
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: var(--ink-body);
+  border-top: 1px solid rgba(50, 82, 152, 0.09);
+  vertical-align: middle;
+}
+
+.erp-compare-table tbody tr:hover td {
+  background: #FAFBFD;
+}
+
+.erp-compare-area {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--ink-navy);
+}
+
+.erp-compare-manual {
+  color: var(--ink-muted);
+}
+
+.erp-compare-cloud {
+  font-weight: 600;
+  color: var(--ink-heading);
+  background: rgba(243, 247, 253, 0.55);
+}
+
+.erp-cell-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.erp-cell-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.erp-cell-dot.is-muted { background: #CBD5E1; }
+.erp-cell-dot.is-green { background: var(--status-green); }
+
+/* --------------------------------------------------------------------------
+   7. SECTION 5 – REGIONAL CUSTOMIZATION & STATS
+   -------------------------------------------------------------------------- */
+.erp-regional-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  align-items: center;
+  gap: clamp(32px, 4.5vw, 60px);
+}
+
+.erp-regional-copy p {
+  font-size: 1.02rem;
+  line-height: 1.72;
+  color: var(--ink-body);
+}
+
+.erp-regional-copy p + p {
+  margin-top: 16px;
+}
+
+.erp-regional-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.erp-regional-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  background: var(--brand-blue-soft);
+  border: 1px solid rgba(50, 82, 152, 0.14);
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--brand-blue);
+}
+
+.erp-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.erp-stat-card {
+  padding: 24px 22px;
+  border-radius: var(--radius-lg);
+  background: #FFFFFF;
+  border: 1px solid rgba(50, 82, 152, 0.14);
+  box-shadow: var(--shadow-sm);
+}
+
+.erp-stat-card--blue {
+  background: linear-gradient(155deg, #F3F7FD 0%, #FFFFFF 100%);
+}
+
+.erp-stat-val {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 2.6vw, 2.25rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--brand-blue);
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.erp-stat-val.is-accent {
+  color: var(--brand-accent);
+}
+
+.erp-stat-card p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--ink-body);
+}
+
+/* --------------------------------------------------------------------------
+   8. SECTION 6 – WHO IT IS FOR (3 TIER CARDS)
+   -------------------------------------------------------------------------- */
+.erp-tiers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.erp-tier-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 30px 26px;
+  border-radius: var(--radius-lg);
+  background: #FFFFFF;
+  border: 1px solid rgba(50, 82, 152, 0.14);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.3s var(--ease-out-expo), border-color 0.25s ease, box-shadow 0.3s ease;
+}
+
+.erp-tier-card--featured {
+  background: linear-gradient(160deg, #F3F7FD 0%, #FFFFFF 100%);
+  border-color: rgba(50, 82, 152, 0.28);
+  box-shadow: var(--shadow-md);
+}
+
+.erp-tier-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.erp-tier-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.24rem;
+  font-weight: 800;
+  color: var(--ink-navy);
+  margin-bottom: 10px;
+}
+
+.erp-tier-desc {
+  font-size: 0.94rem;
+  line-height: 1.62;
+  color: var(--ink-body);
+}
+
+.erp-tier-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(50, 82, 152, 0.1);
+}
+
+.erp-tier-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink-heading);
+}
+
+.erp-tier-list svg {
+  width: 16px;
+  height: 16px;
+  color: var(--brand-blue);
+  flex-shrink: 0;
+}
+
+/* --------------------------------------------------------------------------
+   9. SECTION 7 – 5-STEP IMPLEMENTATION ROADMAP
+   -------------------------------------------------------------------------- */
+.erp-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(20px, 2.5vw, 32px);
+}
+
+.erp-step-card {
+  position: relative;
+  padding: 12px 6px;
+  text-align: center;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  transition: transform 0.28s var(--ease-out-expo);
+}
+
+.erp-step-card:hover {
+  transform: translateY(-4px);
+}
+
+.erp-step-num {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 3.15rem;
+  font-weight: 800;
+  line-height: 0.9;
+  height: 2.28rem;
+  overflow: hidden;
+  letter-spacing: -0.04em;
+  color: #D4DCE9;
+  margin-bottom: 12px;
+  transition: color 0.25s ease;
+}
+
+.erp-step-card:first-child .erp-step-num {
+  color: var(--ink-navy);
+}
+
+.erp-steps-grid:hover .erp-step-card:first-child:not(:hover) .erp-step-num {
+  color: #D4DCE9;
+}
+
+.erp-step-card:hover .erp-step-num,
+.erp-step-num:hover {
+  color: var(--ink-navy);
+}
+
+.erp-step-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--ink-navy);
+  margin-bottom: 10px;
+}
+
+.erp-step-card p {
+  font-size: 0.92rem;
+  line-height: 1.62;
+  color: var(--ink-body);
+}
+
+/* --------------------------------------------------------------------------
+   10. SECTION 8 – CTA TRUST POINTS
+   -------------------------------------------------------------------------- */
+.erp-cta-trust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  margin-top: 22px;
+}
+
+.erp-cta-trust span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.erp-cta-trust svg {
+  width: 16px;
+  height: 16px;
+  color: #84B8FF;
+  flex-shrink: 0;
+}
+
+/* --------------------------------------------------------------------------
+   11. SECTION 9 – FAQ ACCORDION (2-COLUMN LAYOUT MATCHING ABOUT US)
+   -------------------------------------------------------------------------- */
+.faq-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+  align-items: start;
+  gap: clamp(36px, 5vw, 68px);
+}
+
+.faq-intro-col {
+  position: sticky;
+  top: calc(var(--header-height) + 28px);
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faq-item {
+  border-radius: 16px;
+  background: #FFFFFF;
+  border: 1px solid rgba(50, 82, 152, 0.13);
+  box-shadow: var(--shadow-xs);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.faq-item:hover {
+  border-color: rgba(50, 82, 152, 0.28);
+  box-shadow: var(--shadow-sm);
+}
+
+.faq-item.is-open {
+  border-color: rgba(50, 82, 152, 0.34);
+  box-shadow: var(--shadow-md);
+}
+
+.faq-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 22px;
+  text-align: left;
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--ink-navy);
+  cursor: pointer;
+}
+
+.faq-q-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.faq-num {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--brand-blue);
+  flex-shrink: 0;
+}
+
+.faq-plusminus {
+  position: relative;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--brand-blue-soft);
+  color: var(--brand-blue);
+  flex-shrink: 0;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.faq-item.is-open .faq-plusminus {
+  background: var(--brand-blue);
+  color: #FFFFFF;
+}
+
+.faq-plusminus::before,
+.faq-plusminus::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 12px;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transform: translate(-50%, -50%);
+  transition: transform 0.28s var(--ease-out-expo), opacity 0.2s ease;
+}
+
+.faq-plusminus::after {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.faq-item.is-open .faq-plusminus::after {
+  transform: translate(-50%, -50%) rotate(0deg);
+  opacity: 0;
+}
+
+.faq-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.34s var(--ease-out-expo);
+}
+
+.faq-item.is-open .faq-panel {
+  grid-template-rows: 1fr;
+}
+
+.faq-panel-inner {
+  overflow: hidden;
+}
+
+.faq-panel-inner p {
+  padding: 0 22px 20px 50px;
+  font-size: 0.95rem;
+  line-height: 1.68;
+  color: var(--ink-body);
+}
+
+/* --------------------------------------------------------------------------
+   12. RESPONSIVE BREAKPOINTS
+   -------------------------------------------------------------------------- */
+@media (max-width: 1140px) {
+  .erp-mod-scroll-section {
+    min-height: auto;
+  }
+
+  .erp-mod-sticky-wrap {
+    position: static;
+    min-height: auto;
+    padding-block: clamp(48px, 6vw, 72px);
+  }
+
+  .erp-evolution-grid,
+  .erp-buyer-split,
+  .erp-mod-split,
+  .erp-regional-grid,
+  .faq-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .erp-mod-copy {
+    order: -1;
+    max-width: 680px;
+  }
+
+  .faq-intro-col {
+    position: static;
+  }
+
+  .erp-wallet-stage {
+    padding: 96px 6px 120px;
+  }
+
+  .erp-wallet-stack {
+    width: 320px;
+    height: 248px;
+  }
+
+  .erp-wallet-card {
+    padding: 18px 20px 20px;
+  }
+
+  .erp-w-body h3 {
+    font-size: 1.34rem;
+  }
+
+  .erp-w-body p {
+    font-size: 0.94rem;
+  }
+
+  .erp-mod-arc-stage {
+    padding: 106px 12px 116px;
+    margin-top: 12px;
+  }
+
+  .erp-mod-arc {
+    width: 360px;
+    height: 264px;
+  }
+
+  .erp-arc-card[data-arc-pos="-2"] {
+    transform: translate(-12px, -84px) rotate(-7deg) scale(0.86);
+  }
+
+  .erp-arc-card[data-arc-pos="-1"] {
+    transform: translate(-6px, -44px) rotate(-3.5deg) scale(0.93);
+  }
+
+  .erp-arc-card[data-arc-pos="1"] {
+    transform: translate(-4px, 44px) rotate(3.5deg) scale(0.93);
+  }
+
+  .erp-arc-card[data-arc-pos="2"] {
+    transform: translate(-10px, 84px) rotate(7deg) scale(0.86);
+  }
+
+  .erp-arc-card {
+    padding: 18px 20px;
+  }
+
+  .erp-arc-body h3 {
+    font-size: 1.24rem;
+  }
+
+  .erp-arc-body p {
+    font-size: 0.88rem;
+  }
+
+  .erp-mod-nav {
+    grid-template-columns: 1fr;
+  }
+
+  .erp-checklist-grid,
+  .erp-modules-grid,
+  .erp-tiers-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .erp-steps-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .erp-wallet-stage {
+    padding: 98px 6px 126px;
+  }
+
+  .erp-wallet-stack {
+    width: min(316px, calc(100vw - 44px));
+    height: 244px;
+  }
+
+  .erp-wallet-card {
+    padding: 18px 20px 20px;
+  }
+
+  .erp-w-body h3 {
+    font-size: 1.32rem;
+  }
+
+  .erp-w-body p {
+    font-size: 0.92rem;
+  }
+
+  .erp-mod-arc-stage {
+    padding: 92px 8px 104px;
+    margin-top: 10px;
+  }
+
+  .erp-mod-arc {
+    width: min(304px, calc(100vw - 48px));
+    height: 246px;
+  }
+
+  .erp-arc-card[data-arc-pos="-2"] {
+    transform: translate(-12px, -84px) rotate(-7deg) scale(0.86);
+  }
+
+  .erp-arc-card[data-arc-pos="-1"] {
+    transform: translate(-6px, -44px) rotate(-3.5deg) scale(0.93);
+  }
+
+  .erp-arc-card[data-arc-pos="1"] {
+    transform: translate(-4px, 44px) rotate(3.5deg) scale(0.93);
+  }
+
+  .erp-arc-card[data-arc-pos="2"] {
+    transform: translate(-10px, 84px) rotate(7deg) scale(0.86);
+  }
+
+  .erp-arc-card {
+    padding: 18px 20px;
+  }
+
+  .erp-arc-body h3 {
+    font-size: 1.24rem;
+  }
+
+  .erp-arc-body p {
+    font-size: 0.88rem;
+  }
+
+  .erp-mod-nav {
+    grid-template-columns: 1fr;
+  }
+
+  .erp-checklist-grid,
+  .erp-modules-grid,
+  .erp-tiers-grid,
+  .erp-steps-grid,
+  .erp-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .faq-trigger {
+    padding: 16px 18px;
+    font-size: 0.96rem;
+  }
+
+  .faq-panel-inner p {
+    padding: 0 18px 18px 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq-panel,
+  .faq-plusminus::after {
+    transition-duration: 0.01ms !important;
+  }
+}

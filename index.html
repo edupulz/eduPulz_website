@@ -46,7 +46,7 @@
   <link rel="preload" as="image" href="assets/logo-header.png">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
 
   <!-- Immediate JS Capability Flag to Prevent Flash of Hidden Reveal Elements -->
   <script>document.documentElement.classList.replace('no-js', 'js');</script>
@@ -90,8 +90,10 @@
         ],
         "address": {
           "@type": "PostalAddress",
+          "streetAddress": "No. 60, First Floor, 6th Street, Kumarasamy Nagar, Sholinganallur",
           "addressLocality": "Chennai",
           "addressRegion": "Tamil Nadu",
+          "postalCode": "600119",
           "addressCountry": "IN"
         }
       },
@@ -163,17 +165,16 @@
       <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
         <ul class="nav-list">
           <li><a href="#home" class="nav-link is-active" data-nav-link>Home</a></li>
-          <li><a href="#about" class="nav-link" data-nav-link>About Us</a></li>
-          <li><a href="#features" class="nav-link" data-nav-link>Features</a></li>
+          <li><a href="about-us.html" class="nav-link" data-nav-link>About eduPulz</a></li>
           <li><a href="#modules" class="nav-link" data-nav-link>Modules</a></li>
-          <li><a href="#parent-app" class="nav-link" data-nav-link>Parent App</a></li>
+          <li><a href="best-school-management-software.html" class="nav-link" data-nav-link>Best School ERP</a></li>
           <li><a href="#contact" class="nav-link" data-nav-link>Contact</a></li>
         </ul>
       </nav>
 
       <div class="nav-actions">
         <button type="button" class="btn btn-primary btn-nav magnetic-btn" data-open-demo="Header Navigation">
-          <span>Book a Free Demo</span>
+          <span>Schedule a Demo</span>
           <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
             <path d="M4.5 10H15.5M15.5 10L10.75 5.25M15.5 10L10.75 14.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
@@ -200,25 +201,19 @@
         <nav aria-label="Mobile Navigation">
           <ul class="mobile-nav-list">
             <li><a href="#home" class="mobile-nav-link">Home</a></li>
-            <li><a href="#about" class="mobile-nav-link">About Us</a></li>
-            <li><a href="#features" class="mobile-nav-link">Features</a></li>
+            <li><a href="about-us.html" class="mobile-nav-link">About eduPulz</a></li>
             <li><a href="#modules" class="mobile-nav-link">Modules</a></li>
-            <li><a href="#parent-app" class="mobile-nav-link">Parent App</a></li>
+            <li><a href="best-school-management-software.html" class="mobile-nav-link">Best School ERP</a></li>
             <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
           </ul>
         </nav>
         <div class="mobile-drawer-footer">
           <button type="button" class="btn btn-primary btn-full" data-open-demo="Mobile Menu">
-            <span>Book a Free Demo</span>
+            <span>Schedule a Demo</span>
             <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
               <path d="M4.5 10H15.5M15.5 10L10.75 5.25M15.5 10L10.75 14.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </button>
-          <div class="mobile-drawer-contact">
-            <a href="tel:+919840962424">+91 98409 62424</a>
-            <span aria-hidden="true">•</span>
-            <a href="mailto:support@edupulz.com">support@edupulz.com</a>
-          </div>
         </div>
       </div>
     </div>
@@ -237,7 +232,7 @@
       </div>
 
       <div class="container hero-grid">
-        <!-- Left Column: Editorial Value Proposition -->
+        <!-- Right Column (Desktop) / Top (Mobile): Editorial Value Proposition -->
         <div class="hero-content">
           <div class="eyebrow reveal-hero" style="--hero-delay: 0ms;">INTELLIGENT SCHOOL MANAGEMENT ERP</div>
 
@@ -257,219 +252,251 @@
               </svg>
             </button>
 
-            <a href="#features" class="btn btn-secondary btn-lg">
-              <span>Explore Our Features</span>
-              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                <path d="M10 4.5V15.5M10 15.5L5.25 10.75M10 15.5L14.75 10.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <button type="button" class="btn btn-secondary btn-lg" data-open-video="yaLthW5fsjU">
+              <svg class="btn-icon-play" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true">
+                <path d="M5.2 3.8C4.6 3.45 3.9 3.88 3.9 4.56V13.44C3.9 14.12 4.6 14.55 5.2 14.2L13.1 9.76C13.72 9.41 13.72 8.59 13.1 8.24L5.2 3.8Z"/>
               </svg>
-            </a>
+              <span>Watch 2-Min Tour</span>
+            </button>
           </div>
+        </div>
 
-    </div>
-
-        <!-- Right Column: Interactive SaaS School ERP Dashboard Mockup + 5 Floating Cards -->
+        <!-- Left Column (Desktop): Light Smartphone Mockup + Running ECG Pulse Wave -->
         <div class="hero-visual reveal-hero" style="--hero-delay: 180ms;" data-hero-parallax>
-          <div class="dashboard-stage">
-            <!-- Main SaaS ERP Application Window -->
-            <div class="erp-window" role="region" aria-label="eduPulz Cloud School ERP Interface Preview">
-              <!-- Browser / App Chrome -->
-              <div class="erp-chrome">
-                <div class="erp-dots" aria-hidden="true">
-                  <span></span><span></span><span></span>
-                </div>
-                <div class="erp-url-bar">
-                  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                    <rect x="3.5" y="7" width="9" height="6.5" rx="1.5" stroke="currentColor" stroke-width="1.3"/>
-                    <path d="M5.5 7V5C5.5 3.61929 6.61929 2.5 8 2.5C9.38071 2.5 10.5 3.61929 10.5 5V7" stroke="currentColor" stroke-width="1.3"/>
-                  </svg>
-                  <span>cloud.edupulz.com/campus-command</span>
-                </div>
-                <div class="erp-live-badge">
-                  <span class="pulse-indicator"></span>
-                  <span>Live Sync</span>
-                </div>
-              </div>
+          <div class="hero-phone-stage">
+            <!-- Running ECG-Style Heartbeat Pulse Wave Behind Phone -->
+            <div class="hero-pulse-bg" aria-hidden="true">
+              <svg class="hero-pulse-svg" viewBox="0 0 800 180" fill="none" preserveAspectRatio="xMidYMid meet">
+                <defs>
+                  <linearGradient id="heroPulseGrad" x1="0" y1="90" x2="800" y2="90" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#325298" stop-opacity="0"/>
+                    <stop offset="14%" stop-color="#325298" stop-opacity="0.88"/>
+                    <stop offset="48%" stop-color="#4A74CC" stop-opacity="0.95"/>
+                    <stop offset="68%" stop-color="#D43A2A" stop-opacity="0.95"/>
+                    <stop offset="86%" stop-color="#325298" stop-opacity="0.88"/>
+                    <stop offset="100%" stop-color="#325298" stop-opacity="0"/>
+                  </linearGradient>
+                  <linearGradient id="heroPulseSweepGrad" x1="0" y1="90" x2="800" y2="90" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#325298" stop-opacity="0"/>
+                    <stop offset="15%" stop-color="#4A74CC" stop-opacity="1"/>
+                    <stop offset="50%" stop-color="#D43A2A" stop-opacity="1"/>
+                    <stop offset="85%" stop-color="#325298" stop-opacity="1"/>
+                    <stop offset="100%" stop-color="#325298" stop-opacity="0"/>
+                  </linearGradient>
+                  <filter id="heroPulseGlow" x="-10%" y="-40%" width="120%" height="180%">
+                    <feGaussianBlur stdDeviation="4" result="blur"/>
+                    <feMerge>
+                      <feMergeNode in="blur"/>
+                      <feMergeNode in="SourceGraphic"/>
+                    </feMerge>
+                  </filter>
+                  <radialGradient id="heroPulseDotGlow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+                    <stop offset="40%" stop-color="#D43A2A" stop-opacity="0.95"/>
+                    <stop offset="100%" stop-color="#D43A2A" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
 
-              <!-- App Workspace Shell -->
-              <div class="erp-body">
-                <!-- Slim App Rail -->
-                <aside class="erp-rail" aria-hidden="true">
-                  <div class="rail-icon is-active" title="Dashboard">
-                    <svg viewBox="0 0 18 18" fill="none"><rect x="2.5" y="2.5" width="5.5" height="5.5" rx="1.4" stroke="currentColor" stroke-width="1.5"/><rect x="10" y="2.5" width="5.5" height="5.5" rx="1.4" stroke="currentColor" stroke-width="1.5"/><rect x="2.5" y="10" width="5.5" height="5.5" rx="1.4" stroke="currentColor" stroke-width="1.5"/><rect x="10" y="10" width="5.5" height="5.5" rx="1.4" stroke="currentColor" stroke-width="1.5"/></svg>
-                  </div>
-                  <div class="rail-icon" title="Students">
-                    <svg viewBox="0 0 18 18" fill="none"><circle cx="9" cy="6" r="2.8" stroke="currentColor" stroke-width="1.5"/><path d="M3.8 14.8C4.6 12.4 6.6 11.2 9 11.2C11.4 11.2 13.4 12.4 14.2 14.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-                  </div>
-                  <div class="rail-icon" title="Attendance">
-                    <svg viewBox="0 0 18 18" fill="none"><rect x="2.8" y="3.5" width="12.4" height="11.8" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M6.2 9.6L8.1 11.5L12 7.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  </div>
-                  <div class="rail-icon" title="Fee Management">
-                    <svg viewBox="0 0 18 18" fill="none"><rect x="2.5" y="4.2" width="13" height="9.6" rx="1.8" stroke="currentColor" stroke-width="1.5"/><path d="M2.5 7.5H15.5" stroke="currentColor" stroke-width="1.5"/></svg>
-                  </div>
-                  <div class="rail-icon" title="Examinations">
-                    <svg viewBox="0 0 18 18" fill="none"><path d="M4 13.5V9.5M9 13.5V5.5M14 13.5V7.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-                  </div>
-                </aside>
+                <!-- Soft Ambient Glow Path -->
+                <path
+                  class="hero-pulse-glow-line"
+                  d="M0 95 L64 95 L78 86 L90 95 L108 95 L120 42 L134 142 L148 70 L160 95 L235 95 L565 95 L616 95 L628 85 L640 95 L656 95 L668 38 L682 146 L696 68 L708 95 L800 95"
+                  stroke="url(#heroPulseGrad)"
+                  stroke-width="6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  opacity="0.22"
+                />
 
-                <!-- Main Dashboard Canvas -->
-                <div class="erp-main">
-                  <div class="erp-topbar">
-                    <div>
-                      <span class="erp-kicker">Academic Session 2026–27</span>
-                      <p class="erp-heading">Principal’s Command Overview</p>
+                <!-- Crisp Base ECG Path -->
+                <path
+                  id="hero-ecg-track"
+                  class="hero-pulse-base-line"
+                  d="M0 95 L64 95 L78 86 L90 95 L108 95 L120 42 L134 142 L148 70 L160 95 L235 95 L565 95 L616 95 L628 85 L640 95 L656 95 L668 38 L682 146 L696 68 L708 95 L800 95"
+                  stroke="url(#heroPulseGrad)"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  opacity="0.45"
+                />
+
+                <!-- Continuous Running Pulse Sweep -->
+                <path
+                  class="hero-pulse-runner"
+                  pathLength="1000"
+                  d="M0 95 L64 95 L78 86 L90 95 L108 95 L120 42 L134 142 L148 70 L160 95 L235 95 L565 95 L616 95 L628 85 L640 95 L656 95 L668 38 L682 146 L696 68 L708 95 L800 95"
+                  stroke="url(#heroPulseSweepGrad)"
+                  stroke-width="2.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  filter="url(#heroPulseGlow)"
+                />
+
+                <!-- Traveling Glowing Pulse Dot -->
+                <g class="hero-pulse-dot-group">
+                  <circle r="10" fill="url(#heroPulseDotGlow)"/>
+                  <circle r="3.4" fill="#FFFFFF" stroke="#D43A2A" stroke-width="1.6"/>
+                  <animateMotion dur="3.8s" repeatCount="indefinite" rotate="auto">
+                    <mpath href="#hero-ecg-track"/>
+                  </animateMotion>
+                </g>
+              </svg>
+            </div>
+
+            <!-- Custom-Designed Light Smartphone Mockup (Pure HTML/CSS) -->
+            <div class="hero-phone" role="region" aria-label="eduPulz Parent App Mobile Preview">
+              <div class="hero-phone-bezel">
+                <div class="hero-phone-screen">
+                  <!-- Pill-Shaped Camera Cutout -->
+                  <div class="hero-phone-island" aria-hidden="true">
+                    <span class="hero-phone-lens"></span>
+                  </div>
+
+                  <!-- Status Bar -->
+                  <div class="hero-phone-statusbar" aria-hidden="true">
+                    <span class="hp-time">9:41</span>
+                    <div class="hp-status-icons">
+                      <svg viewBox="0 0 16 12" fill="none">
+                        <rect x="1" y="7" width="2.2" height="4" rx="0.6" fill="currentColor"/>
+                        <rect x="4.5" y="5" width="2.2" height="6" rx="0.6" fill="currentColor"/>
+                        <rect x="8" y="3" width="2.2" height="8" rx="0.6" fill="currentColor"/>
+                        <rect x="11.5" y="1" width="2.2" height="10" rx="0.6" fill="currentColor" opacity="0.35"/>
+                      </svg>
+                      <svg viewBox="0 0 16 12" fill="none">
+                        <path d="M2 4.5C5.4 1.5 10.6 1.5 14 4.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                        <path d="M4.5 7.2C6.5 5.4 9.5 5.4 11.5 7.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                        <circle cx="8" cy="10" r="1.2" fill="currentColor"/>
+                      </svg>
+                      <svg viewBox="0 0 20 12" fill="none">
+                        <rect x="1" y="2" width="15" height="8" rx="2" stroke="currentColor" stroke-width="1.2"/>
+                        <rect x="2.8" y="3.8" width="10.4" height="4.4" rx="0.8" fill="currentColor"/>
+                        <path d="M17.5 4.5V7.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                      </svg>
                     </div>
-                    <div class="erp-tabs" role="tablist" aria-label="Dashboard Preview Mode">
-                      <button type="button" class="erp-tab is-active" role="tab" aria-selected="true" data-erp-view="overview">Overview</button>
-                      <button type="button" class="erp-tab" role="tab" aria-selected="false" data-erp-view="academics">Academics</button>
-                      <button type="button" class="erp-tab" role="tab" aria-selected="false" data-erp-view="finance">Finance</button>
-                    </div>
                   </div>
 
-                  <!-- KPI Row (Updates dynamically with tab switch) -->
-                  <div class="erp-kpi-row">
-                    <div class="erp-kpi-card">
-                      <span class="kpi-label" id="mock-kpi-1-label">Active Enrollment</span>
-                      <div class="kpi-value-row">
-                        <strong class="kpi-value" id="mock-kpi-1-val">2,480</strong>
-                        <span class="kpi-pill kpi-pill-pos" id="mock-kpi-1-tag">All Grades</span>
+                  <!-- App Greeting + Student Avatar Chip -->
+                  <div class="hp-header">
+                    <div class="hp-header-top">
+                      <span class="hp-brand-tag">eduPulz Parent</span>
+                      <div class="hp-student-chip">
+                        <span class="hp-avatar" aria-hidden="true">AS</span>
+                        <span class="hp-student-name">Ananya • VI-B</span>
                       </div>
                     </div>
-                    <div class="erp-kpi-card">
-                      <span class="kpi-label" id="mock-kpi-2-label">Daily Attendance</span>
-                      <div class="kpi-value-row">
-                        <strong class="kpi-value" id="mock-kpi-2-val">96.4%</strong>
-                        <span class="kpi-pill kpi-pill-pos" id="mock-kpi-2-tag">Verified</span>
-                      </div>
-                    </div>
-                    <div class="erp-kpi-card">
-                      <span class="kpi-label" id="mock-kpi-3-label">Term Fee Cleared</span>
-                      <div class="kpi-value-row">
-                        <strong class="kpi-value" id="mock-kpi-3-val">91.8%</strong>
-                        <span class="kpi-pill kpi-pill-blue" id="mock-kpi-3-tag">Auto-Reconciled</span>
-                      </div>
-                    </div>
+                    <p class="hp-greeting">Good morning, Parent</p>
                   </div>
 
-                  <!-- Analytics Chart + Live Campus Stream -->
-                  <div class="erp-lower-grid">
-                    <div class="erp-chart-box">
-                      <div class="erp-box-header">
-                        <span id="mock-chart-title">Campus Operations Pulse</span>
-                        <span class="erp-box-sub">Mon – Sat</span>
-                      </div>
-                      <svg class="erp-chart-svg" viewBox="0 0 260 96" fill="none" aria-hidden="true">
+                  <!-- Circular "School Pulse" Progress Ring -->
+                  <div class="hp-pulse-card">
+                    <div class="hp-ring-wrap">
+                      <svg class="hp-ring-svg" viewBox="0 0 64 64" aria-hidden="true">
                         <defs>
-                          <linearGradient id="erpAreaGrad" x1="0" y1="0" x2="0" y2="96" gradientUnits="userSpaceOnUse">
-                            <stop offset="0%" stop-color="#325298" stop-opacity="0.26"/>
-                            <stop offset="100%" stop-color="#325298" stop-opacity="0"/>
+                          <linearGradient id="hpRingGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#325298"/>
+                            <stop offset="100%" stop-color="#D43A2A"/>
                           </linearGradient>
                         </defs>
-                        <line x1="0" y1="20" x2="260" y2="20" stroke="#E8EEF8" stroke-dasharray="3 3"/>
-                        <line x1="0" y1="50" x2="260" y2="50" stroke="#E8EEF8" stroke-dasharray="3 3"/>
-                        <line x1="0" y1="80" x2="260" y2="80" stroke="#E8EEF8"/>
-                        <path id="mock-chart-area" d="M8 68 C42 62, 65 40, 98 44 C132 48, 155 24, 192 28 C218 30, 236 15, 252 14 L252 80 L8 80 Z" fill="url(#erpAreaGrad)"/>
-                        <path id="mock-chart-line" d="M8 68 C42 62, 65 40, 98 44 C132 48, 155 24, 192 28 C218 30, 236 15, 252 14" stroke="#325298" stroke-width="2.6" stroke-linecap="round"/>
-                        <circle cx="98" cy="44" r="3.5" fill="#FFFFFF" stroke="#325298" stroke-width="2.2"/>
-                        <circle cx="192" cy="28" r="3.5" fill="#FFFFFF" stroke="#325298" stroke-width="2.2"/>
-                        <circle cx="252" cy="14" r="4.5" fill="#D43A2A" stroke="#FFFFFF" stroke-width="2"/>
+                        <circle cx="32" cy="32" r="25" stroke="#E6EEF9" stroke-width="5.5" fill="none"/>
+                        <circle cx="32" cy="32" r="25" stroke="url(#hpRingGrad)" stroke-width="5.5" fill="none" stroke-dasharray="157" stroke-dashoffset="11" stroke-linecap="round"/>
                       </svg>
-                      <div class="erp-chart-days" aria-hidden="true">
-                        <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+                      <span class="hp-ring-score">96%</span>
+                    </div>
+                    <div class="hp-pulse-meta">
+                      <span class="hp-pulse-title">School Pulse</span>
+                      <strong class="hp-pulse-status">Healthy &amp; On Track</strong>
+                      <span class="hp-pulse-sub">Synced 2 mins ago</span>
+                    </div>
+                  </div>
+
+                  <!-- Stack of Soft-Tinted Parent App Cards -->
+                  <div class="hp-cards-stack">
+                    <!-- 1. Attendance -->
+                    <div class="hp-app-card hp-card-attendance">
+                      <span class="hp-card-icon" aria-hidden="true">
+                        <svg viewBox="0 0 18 18" fill="none">
+                          <rect x="2.8" y="3.2" width="12.4" height="11.6" rx="2.5" stroke="currentColor" stroke-width="1.5"/>
+                          <path d="M6.2 9.4L8.1 11.3L12 7.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                      </span>
+                      <div class="hp-card-body">
+                        <span class="hp-card-label">Attendance</span>
+                        <span class="hp-card-detail">Present • 08:25 AM</span>
                       </div>
+                      <span class="hp-pill hp-pill-green">Present</span>
                     </div>
 
-                    <div class="erp-activity-box">
-                      <div class="erp-box-header">
-                        <span>Department Status</span>
-                        <span class="status-live-dot">Live</span>
+                    <!-- 2. Bus Tracking -->
+                    <div class="hp-app-card hp-card-bus">
+                      <span class="hp-card-icon" aria-hidden="true">
+                        <svg viewBox="0 0 18 18" fill="none">
+                          <rect x="3.2" y="3" width="11.6" height="10.2" rx="2.4" stroke="currentColor" stroke-width="1.5"/>
+                          <path d="M3.2 8.2H14.8" stroke="currentColor" stroke-width="1.4"/>
+                          <circle cx="5.8" cy="11" r="0.9" fill="currentColor"/>
+                          <circle cx="12.2" cy="11" r="0.9" fill="currentColor"/>
+                          <path d="M5.2 13.4V15M12.8 13.4V15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                      </span>
+                      <div class="hp-card-body">
+                        <span class="hp-card-label">Bus Tracking</span>
+                        <span class="hp-card-detail">Route #08 • Stop 4</span>
                       </div>
-                      <ul class="erp-mini-list">
-                        <li>
-                          <span class="mini-tag tag-blue">Admissions</span>
-                          <span>42 Applications Verified</span>
-                        </li>
-                        <li>
-                          <span class="mini-tag tag-green">Attendance</span>
-                          <span>48/48 Sections Marked</span>
-                        </li>
-                        <li>
-                          <span class="mini-tag tag-orange">Transport</span>
-                          <span>18 School Buses Active</span>
-                        </li>
-                      </ul>
+                      <span class="hp-eta-badge">
+                        <span class="hp-live-dot" aria-hidden="true"></span>
+                        <span>4 min</span>
+                      </span>
+                    </div>
+
+                    <!-- 3. Homework -->
+                    <div class="hp-app-card hp-card-homework">
+                      <span class="hp-card-icon" aria-hidden="true">
+                        <svg viewBox="0 0 18 18" fill="none">
+                          <path d="M4.2 3.2H11.5L14 5.7V14.2C14 14.75 13.55 15.2 13 15.2H4.2C3.65 15.2 3.2 14.75 3.2 14.2V4.2C3.2 3.65 3.65 3.2 4.2 3.2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                          <path d="M6 8.5H11.2M6 11.4H9.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                      </span>
+                      <div class="hp-card-body">
+                        <span class="hp-card-label">Homework</span>
+                        <span class="hp-card-detail">Math &amp; Science</span>
+                      </div>
+                      <span class="hp-pill hp-pill-blue">2 Due</span>
+                    </div>
+
+                    <!-- 4. Fee Status -->
+                    <div class="hp-app-card hp-card-fees">
+                      <span class="hp-card-icon" aria-hidden="true">
+                        <svg viewBox="0 0 18 18" fill="none">
+                          <rect x="2.5" y="4.2" width="13" height="9.6" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                          <path d="M2.5 7.6H15.5" stroke="currentColor" stroke-width="1.4"/>
+                          <path d="M5.5 11H8.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                      </span>
+                      <div class="hp-card-body">
+                        <span class="hp-card-label">Fee Status</span>
+                        <span class="hp-card-detail">Term II • Cleared</span>
+                      </div>
+                      <span class="hp-pill hp-pill-green">Paid</span>
+                    </div>
+
+                    <!-- 5. Latest School Notice -->
+                    <div class="hp-app-card hp-card-notice">
+                      <span class="hp-card-icon hp-icon-accent" aria-hidden="true">
+                        <svg viewBox="0 0 18 18" fill="none">
+                          <path d="M9 3.2C6.8 3.2 5.2 4.8 5.2 7V10.2L3.8 12H14.2L12.8 10.2V7C12.8 4.8 11.2 3.2 9 3.2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                          <path d="M7.5 14C7.8 14.6 8.3 15 9 15C9.7 15 10.2 14.6 10.5 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                      </span>
+                      <div class="hp-card-body">
+                        <span class="hp-card-label">School Notice</span>
+                        <span class="hp-card-detail">Science Expo • Fri</span>
+                      </div>
+                      <span class="hp-pill hp-pill-accent">New</span>
                     </div>
                   </div>
                 </div>
               </div>
-            </div>
-
-            <!-- Floating Card 1: Attendance -->
-            <div class="float-card float-attendance" aria-hidden="true">
-              <div class="float-ring-wrap">
-                <svg class="float-ring" viewBox="0 0 44 44">
-                  <circle cx="22" cy="22" r="18" stroke="#E6ECF7" stroke-width="4" fill="none"/>
-                  <circle cx="22" cy="22" r="18" stroke="#325298" stroke-width="4" fill="none" stroke-dasharray="113" stroke-dashoffset="9" stroke-linecap="round"/>
-                </svg>
-                <span class="float-ring-val">96%</span>
-              </div>
-              <div class="float-meta">
-                <strong>Attendance Synced</strong>
-                <span>Students &amp; Staff • 08:45 AM</span>
-              </div>
-            </div>
-
-            <!-- Floating Card 2: Fee Collection -->
-            <div class="float-card float-fees" aria-hidden="true">
-              <div class="float-icon-badge badge-accent">
-                <svg viewBox="0 0 18 18" fill="none">
-                  <path d="M5 4.5H13M5 8H12M8.5 14L5.5 10.5H8.2C10.1 10.5 11.2 9.4 11.2 7.8C11.2 6.2 10.1 4.5 8.2 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </div>
-              <div class="float-meta">
-                <strong>Fee Collection</strong>
-                <span>Digital Receipt #EP-4092 Issued</span>
-                <div class="mini-progress"><span style="width: 88%;"></span></div>
-              </div>
-            </div>
-
-            <!-- Floating Card 3: Examination Results -->
-            <div class="float-card float-exams" aria-hidden="true">
-              <div class="float-icon-badge badge-blue">
-                <svg viewBox="0 0 18 18" fill="none">
-                  <path d="M3.5 13.5L7.2 9.8L9.8 11.8L14.5 5.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </div>
-              <div class="float-meta">
-                <strong>Exam Results Ready</strong>
-                <span>Term II Report Cards Published</span>
-              </div>
-            </div>
-
-            <!-- Floating Card 4: Student Statistics -->
-            <div class="float-card float-students" aria-hidden="true">
-              <div class="avatar-stack">
-                <span class="av av-1">A</span>
-                <span class="av av-2">K</span>
-                <span class="av av-3">S</span>
-              </div>
-              <div class="float-meta">
-                <strong>Student Records</strong>
-                <span>360° Academic Profiles</span>
-              </div>
-            </div>
-
-            <!-- Floating Card 5: Parent Notifications -->
-            <div class="float-card float-notify" aria-hidden="true">
-              <span class="notify-bell">
-                <svg viewBox="0 0 18 18" fill="none">
-                  <path d="M9 3.2C6.7 3.2 5 4.9 5 7.2V10.4L3.8 12H14.2L13 10.4V7.2C13 4.9 11.3 3.2 9 3.2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-                  <path d="M7.5 14C7.8 14.6 8.3 15 9 15C9.7 15 10.2 14.6 10.5 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                </svg>
-              </span>
-              <div class="float-meta">
-                <strong>Parent App Alert</strong>
-                <span>Instant Circular Delivered</span>
-              </div>
+              <!-- Soft Bottom Fade Overlay -->
+              <div class="hero-phone-fade" aria-hidden="true"></div>
             </div>
           </div>
         </div>
@@ -494,50 +521,7 @@
             From student admissions and attendance to examination management and fee collection, eduPulz simplifies complex workflows and gives school administrators better control over everyday operations.
           </p>
 
-          <!-- Three Supporting Highlights -->
-          <div class="about-highlights">
-            <div class="about-highlight-item">
-              <div class="highlight-icon" aria-hidden="true">
-                <svg viewBox="0 0 22 22" fill="none">
-                  <rect x="3" y="3" width="16" height="16" rx="4" stroke="currentColor" stroke-width="1.7"/>
-                  <path d="M7.5 11.2L9.8 13.5L14.5 8.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </div>
-              <div>
-                <h3 class="highlight-title">Simplified School Administration</h3>
-                <p class="highlight-desc">Eliminate spreadsheets and fragmented registers with structured digital workflows.</p>
-              </div>
-            </div>
-
-            <div class="about-highlight-item">
-              <div class="highlight-icon" aria-hidden="true">
-                <svg viewBox="0 0 22 22" fill="none">
-                  <circle cx="11" cy="6" r="2.5" stroke="currentColor" stroke-width="1.7"/>
-                  <circle cx="5.5" cy="15.5" r="2.5" stroke="currentColor" stroke-width="1.7"/>
-                  <circle cx="16.5" cy="15.5" r="2.5" stroke="currentColor" stroke-width="1.7"/>
-                  <path d="M9.5 8L6.8 13.3M12.5 8L15.2 13.3M8 15.5H14" stroke="currentColor" stroke-width="1.5"/>
-                </svg>
-              </div>
-              <div>
-                <h3 class="highlight-title">Connected School Ecosystem</h3>
-                <p class="highlight-desc">Keep principals, teachers, office staff, and parents aligned in real time.</p>
-              </div>
-            </div>
-
-            <div class="about-highlight-item">
-              <div class="highlight-icon" aria-hidden="true">
-                <svg viewBox="0 0 22 22" fill="none">
-                  <path d="M4 17H18M6.5 14V10M11 14V6M15.5 14V8.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-                </svg>
-              </div>
-              <div>
-                <h3 class="highlight-title">Smarter Data-Driven Decisions</h3>
-                <p class="highlight-desc">Monitor academic trends, fee realization, and campus metrics at a glance.</p>
-              </div>
-            </div>
-          </div>
-
-          <a href="#modules" class="inline-explore-link">
+          <a href="about-us.html" class="inline-explore-link">
             <span>Explore More</span>
             <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
               <path d="M4.5 10H15.5M15.5 10L10.75 5.25M15.5 10L10.75 14.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -545,109 +529,15 @@
           </a>
         </div>
 
-        <!-- Right Column: Layered Software Interface Mockup -->
+        <!-- Right Column: Unified School ERP Ecosystem Illustration -->
         <div class="about-visual reveal-up" style="--reveal-delay: 120ms;">
-          <div class="layered-interface" role="img" aria-label="Layered eduPulz School Management System interfaces connecting administration, academics, and parent communication">
-            <!-- Back Layer: Academic & Admissions Control Sheet -->
-            <div class="layer-card layer-admin">
-              <div class="layer-header">
-                <div class="layer-title-group">
-                  <span class="layer-badge">Admin Console</span>
-                  <strong>Unified Institutional Control</strong>
-                </div>
-                <span class="layer-session">Cloud ERP v4</span>
-              </div>
-
-              <div class="layer-workflow-grid">
-                <div class="workflow-step">
-                  <span class="wf-num">01</span>
-                  <strong>Admissions</strong>
-                  <span>Enquiry to Enrollment</span>
-                </div>
-                <div class="workflow-step">
-                  <span class="wf-num">02</span>
-                  <strong>Academics</strong>
-                  <span>Timetable &amp; Exams</span>
-                </div>
-                <div class="workflow-step">
-                  <span class="wf-num">03</span>
-                  <strong>Finance</strong>
-                  <span>Automated Ledgers</span>
-                </div>
-              </div>
-
-              <div class="layer-table">
-                <div class="layer-row layer-row-head">
-                  <span>Department</span>
-                  <span>Workflow Status</span>
-                  <span>Sync</span>
-                </div>
-                <div class="layer-row">
-                  <span>Student Admissions</span>
-                  <span>Digital Forms &amp; IDs</span>
-                  <span class="sync-chip">Active</span>
-                </div>
-                <div class="layer-row">
-                  <span>Attendance &amp; Leave</span>
-                  <span>Biometric &amp; App Roll-Call</span>
-                  <span class="sync-chip">Active</span>
-                </div>
-                <div class="layer-row">
-                  <span>Fee &amp; Accounts</span>
-                  <span>Online Gateway &amp; Receipts</span>
-                  <span class="sync-chip">Active</span>
-                </div>
-                <div class="layer-row">
-                  <span>Exam Cell</span>
-                  <span>Marks &amp; Report Cards</span>
-                  <span class="sync-chip">Active</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Front Overlapping Layer 1: Teacher Gradebook / Timetable Card -->
-            <div class="layer-card layer-teacher">
-              <div class="mini-card-top">
-                <span class="role-pill role-blue">Teacher Portal</span>
-                <span class="role-time">Grade X – Section A</span>
-              </div>
-              <p class="mini-card-heading">Morning Attendance &amp; Homework</p>
-              <div class="teacher-stat-bars">
-                <div class="t-bar-row">
-                  <span>Present</span>
-                  <div class="t-bar"><i style="width: 95%"></i></div>
-                  <strong>40/42</strong>
-                </div>
-                <div class="t-bar-row">
-                  <span>Homework Logged</span>
-                  <div class="t-bar t-bar-accent"><i style="width: 100%"></i></div>
-                  <strong>Sent</strong>
-                </div>
-              </div>
-            </div>
-
-            <!-- Front Overlapping Layer 2: Parent Mobile App Snapshot -->
-            <div class="layer-card layer-parent-phone">
-              <div class="phone-notch" aria-hidden="true"></div>
-              <div class="mini-card-top">
-                <span class="role-pill role-accent">Parent App</span>
-                <span class="role-time">Instant Update</span>
-              </div>
-              <div class="parent-feed-item">
-                <span class="feed-dot dot-green"></span>
-                <div>
-                  <strong>Attendance Marked Present</strong>
-                  <span>Checked in at 08:32 AM</span>
-                </div>
-              </div>
-              <div class="parent-feed-item">
-                <span class="feed-dot dot-blue"></span>
-                <div>
-                  <strong>Term Fee Receipt Available</strong>
-                  <span>Download PDF in 1 tap</span>
-                </div>
-              </div>
-            </div>
+          <div class="about-image-frame">
+            <img
+              src="Images/about-school-erp.jpg"
+              alt="eduPulz unified school ecosystem connecting campus administration, teachers, parents, and student transport"
+              loading="lazy"
+              decoding="async"
+            >
           </div>
         </div>
       </div>
@@ -863,10 +753,11 @@
       <div class="features-story-track" id="features-story-track">
         <!-- Scroll Anchor Markers for Direct Deep Links -->
         <div class="story-scroll-anchor" id="feature-attendance" style="top: 0%;" aria-hidden="true"></div>
-        <div class="story-scroll-anchor" id="feature-fee" style="top: 22%;" aria-hidden="true"></div>
-        <div class="story-scroll-anchor" id="feature-student" style="top: 44%;" aria-hidden="true"></div>
-        <div class="story-scroll-anchor" id="feature-exam" style="top: 66%;" aria-hidden="true"></div>
-        <div class="story-scroll-anchor" id="parent-app" style="top: 84%;" aria-hidden="true"></div>
+        <div class="story-scroll-anchor" id="feature-fee" style="top: 17%;" aria-hidden="true"></div>
+        <div class="story-scroll-anchor" id="feature-student" style="top: 34%;" aria-hidden="true"></div>
+        <div class="story-scroll-anchor" id="feature-exam" style="top: 51%;" aria-hidden="true"></div>
+        <div class="story-scroll-anchor" id="parent-app" style="top: 68%;" aria-hidden="true"></div>
+        <div class="story-scroll-anchor" id="feature-transport" style="top: 85%;" aria-hidden="true"></div>
 
         <div class="features-story-sticky">
           <div class="container">
@@ -1109,6 +1000,47 @@
                         <span>Fee Pay</span>
                       </div>
                     </div>
+
+                    <!-- SCREEN 06: TRANSPORT MANAGEMENT -->
+                    <div class="phone-screen" data-phone-screen="5" aria-hidden="true">
+                      <div class="ps-card ps-transport-hero">
+                        <div class="ps-route-top">
+                          <div>
+                            <span class="ps-kicker">Route 04 • Morning Express</span>
+                            <strong class="ps-route-title">TN-38-EP-4092</strong>
+                          </div>
+                          <span class="ps-chip-paid">On Route</span>
+                        </div>
+                        <div class="ps-driver-row">
+                          <span>Driver: <b>M. Senthil Kumar</b></span>
+                          <span>ETA: <b>08:20 AM</b></span>
+                        </div>
+                      </div>
+
+                      <div class="ps-section-label">Live Route Stops</div>
+                      <div class="ps-card ps-list-card">
+                        <div class="ps-stop-row is-done">
+                          <span class="ps-stop-dot"></span>
+                          <div><strong>Central Park Stop</strong><span>Departed 07:45 AM</span></div>
+                        </div>
+                        <div class="ps-stop-row is-current">
+                          <span class="ps-stop-dot"></span>
+                          <div><strong>Anna Nagar Gate</strong><span>Arriving in 3 mins</span></div>
+                        </div>
+                        <div class="ps-stop-row">
+                          <span class="ps-stop-dot"></span>
+                          <div><strong>School Campus</strong><span>Scheduled 08:20 AM</span></div>
+                        </div>
+                      </div>
+
+                      <div class="ps-card ps-report-preview">
+                        <div>
+                          <strong>Boarding Alert Sent</strong>
+                          <span>Parents notified on pickup scan</span>
+                        </div>
+                        <span class="ps-gps-badge">GPS</span>
+                      </div>
+                    </div>
                   </div>
 
                   <!-- Home Indicator Bar -->
@@ -1135,6 +1067,7 @@
               <button type="button" class="mobile-feature-tab" role="tab" aria-selected="false" data-story-tab="2">Students</button>
               <button type="button" class="mobile-feature-tab" role="tab" aria-selected="false" data-story-tab="3">Exams</button>
               <button type="button" class="mobile-feature-tab" role="tab" aria-selected="false" data-story-tab="4">Parent App</button>
+              <button type="button" class="mobile-feature-tab" role="tab" aria-selected="false" data-story-tab="5">Transport</button>
             </div>
 
             <!-- In-Place Feature Stage (Only Active Feature Changes Within This Space) -->
@@ -1149,10 +1082,11 @@
                   <p class="story-desc">
                     Biometric, RFID, or a tap. Record student attendance effortlessly and keep parents informed the moment their child arrives.
                   </p>
-                  <div class="story-category-row">
-                    <span class="story-category-pill">Smart Attendance</span>
-                    <span class="story-category-tag">Real-time RFID &amp; Parent Alerts</span>
-                  </div>
+                  <ul class="story-points-list">
+                    <li>Real-time biometric, RFID &amp; mobile roll-call sync</li>
+                    <li>Instant absentee SMS &amp; parent app alerts</li>
+                    <li>Automated class-wise &amp; monthly attendance registers</li>
+                  </ul>
                 </div>
               </article>
 
@@ -1166,10 +1100,11 @@
                   <p class="story-desc">
                     Simplify fee payments, track outstanding balances, and manage school finances through one convenient digital platform.
                   </p>
-                  <div class="story-category-row">
-                    <span class="story-category-pill">Smart Fee Management</span>
-                    <span class="story-category-tag">Online Gateway &amp; Auto Receipts</span>
-                  </div>
+                  <ul class="story-points-list">
+                    <li>Flexible term structures, concessions &amp; fine rules</li>
+                    <li>Online UPI, card &amp; netbanking with instant PDF receipts</li>
+                    <li>Automated due reminders &amp; real-time ledger reconciliation</li>
+                  </ul>
                 </div>
               </article>
 
@@ -1183,10 +1118,11 @@
                   <p class="story-desc">
                     Keep student profiles, academic information, admission details, and essential records organized in one centralized system.
                   </p>
-                  <div class="story-category-row">
-                    <span class="story-category-pill">Student Management</span>
-                    <span class="story-category-tag">360° Digital Student Dossier</span>
-                  </div>
+                  <ul class="story-points-list">
+                    <li>End-to-end digital admissions &amp; enrollment dossiers</li>
+                    <li>360° academic history, sibling links &amp; health records</li>
+                    <li>Instant transfer, bonafide &amp; ID card generation</li>
+                  </ul>
                 </div>
               </article>
 
@@ -1200,10 +1136,11 @@
                   <p class="story-desc">
                     Organize examinations, manage marks, generate report cards, and monitor student performance with greater clarity.
                   </p>
-                  <div class="story-category-row">
-                    <span class="story-category-pill">Examination Management</span>
-                    <span class="story-category-tag">Marks, Grades &amp; Report Cards</span>
-                  </div>
+                  <ul class="story-points-list">
+                    <li>Custom exam schedules, seating plans &amp; mark entry</li>
+                    <li>Automated CBSE, Matric &amp; custom grade report cards</li>
+                    <li>Subject-wise performance analytics &amp; rank insights</li>
+                  </ul>
                 </div>
               </article>
 
@@ -1217,426 +1154,211 @@
                   <p class="story-desc">
                     Keep parents updated with school announcements, attendance notifications, homework, and important academic information.
                   </p>
-                  <div class="story-category-row">
-                    <span class="story-category-pill">eduPulz Parent App</span>
-                    <span class="story-category-tag">Announcements, Diary &amp; Alerts</span>
+                  <ul class="story-points-list">
+                    <li>Instant school circulars, holiday &amp; event notifications</li>
+                    <li>Daily digital diary, homework &amp; worksheet sharing</li>
+                    <li>Direct academic progress &amp; fee updates in one app</li>
+                  </ul>
+                </div>
+              </article>
+
+              <!-- FEATURE 06 – TRANSPORT MANAGEMENT -->
+              <article class="story-chapter" data-story-step="5" aria-hidden="true">
+                <div class="story-chapter-inner">
+                  <div class="story-meta-row">
+                    <span class="story-eyebrow">TRANSPORT MANAGEMENT</span>
                   </div>
+                  <h3 class="story-heading">Safe Journeys. Live Visibility.</h3>
+                  <p class="story-desc">
+                    Manage school routes, vehicle information, driver details, and live transport tracking from pickup to campus.
+                  </p>
+                  <ul class="story-points-list">
+                    <li>Route planning, stop mapping &amp; student bus allocation</li>
+                    <li>Live GPS vehicle tracking &amp; ETA updates for parents</li>
+                    <li>Driver profiles, fitness &amp; insurance compliance alerts</li>
+                  </ul>
                 </div>
               </article>
             </div>
           </div>
         </div>
-          </div>
+      </div>
+    </div>
+    </section>
+
+    <!-- ===================================================================
+         EDITORIAL MANIFESTO BAND (SCROLL-DOWN REVEAL / SCROLL-UP FADE)
+         =================================================================== -->
+    <section class="manifesto-band" id="teaching-manifesto" aria-label="eduPulz Philosophy">
+      <div class="container">
+        <div class="manifesto-inner">
+          <p class="manifesto-statement" id="manifesto-statement">
+            <span class="mw">Teachers</span>
+            <span class="mw">should</span>
+            <span class="mw">teach.</span>
+            <span class="mw">Everything</span>
+            <span class="mw">else</span>
+            <span class="mw">—</span>
+            <span class="mw">the</span>
+            <span class="mw">registers,</span>
+            <span class="mw">the</span>
+            <span class="mw">receipts,</span>
+            <span class="mw">the</span>
+            <span class="mw">reminders</span>
+            <span class="mw">—</span>
+            <span class="mw">should</span>
+            <span class="mw">simply</span>
+            <span class="mw">happen.</span>
+          </p>
         </div>
       </div>
     </section>
 
     <!-- ===================================================================
-         SECTION 05 – BENEFITS OF SCHOOL ERP
+         SECTION 05 – BENEFITS OF SCHOOL ERP (WHY CHOOSE US)
          =================================================================== -->
     <section class="section benefits-section" id="benefits" aria-labelledby="benefits-heading">
       <div class="container">
-        <div class="section-header section-header-center reveal-up">
-          <div class="eyebrow">WHY SCHOOL ERP MATTERS</div>
-          <h2 id="benefits-heading" class="section-title">
-            Less Administration. More Time for Education.
-          </h2>
-          <p class="section-lead">
+        <div class="benefits-header-row reveal-up">
+          <div class="benefits-header-left">
+            <div class="eyebrow benefits-eyebrow">WHY SCHOOL ERP MATTERS</div>
+            <h2 id="benefits-heading" class="section-title benefits-title">
+              Less Administration. More Time for Education.
+            </h2>
+          </div>
+          <p class="benefits-lead">
             Move beyond manual processes and create a more organized, efficient, and connected school environment with eduPulz.
           </p>
         </div>
 
-        <!-- Editorial Three-Part Layout: Left Benefits (01–03) | Central Ecosystem Hub | Right Benefits (04–06) -->
-        <div class="benefits-editorial-layout">
-          <!-- Left Column: Benefits 01 – 03 -->
-          <div class="benefits-column benefits-col-left">
-            <article class="benefit-item reveal-up" data-ecosystem-node="time">
-              <span class="benefit-num">01</span>
-              <div class="benefit-text">
-                <h3 class="benefit-title">Save Valuable Time</h3>
-                <p class="benefit-desc">Automate repetitive administrative tasks and simplify everyday workflows.</p>
-              </div>
-            </article>
+        <div class="benefits-list">
+          <article class="benefit-row reveal-up">
+            <span class="benefit-num">01</span>
+            <h3 class="benefit-title">Save Valuable Time</h3>
+            <p class="benefit-desc">Automate repetitive administrative tasks and simplify everyday workflows.</p>
+          </article>
 
-            <article class="benefit-item reveal-up" data-ecosystem-node="efficiency" style="--reveal-delay: 80ms;">
-              <span class="benefit-num">02</span>
-              <div class="benefit-text">
-                <h3 class="benefit-title">Improve Operational Efficiency</h3>
-                <p class="benefit-desc">Manage multiple school departments through one centralized system.</p>
-              </div>
-            </article>
+          <article class="benefit-row reveal-up" style="--reveal-delay: 50ms;">
+            <span class="benefit-num">02</span>
+            <h3 class="benefit-title">Improve Operational Efficiency</h3>
+            <p class="benefit-desc">Manage multiple school departments through one centralized system.</p>
+          </article>
 
-            <article class="benefit-item reveal-up" data-ecosystem-node="parents" style="--reveal-delay: 160ms;">
-              <span class="benefit-num">03</span>
-              <div class="benefit-text">
-                <h3 class="benefit-title">Enhance Parent Engagement</h3>
-                <p class="benefit-desc">Strengthen communication between schools, teachers, and parents.</p>
-              </div>
-            </article>
-          </div>
+          <article class="benefit-row reveal-up" style="--reveal-delay: 100ms;">
+            <span class="benefit-num">03</span>
+            <h3 class="benefit-title">Enhance Parent Engagement</h3>
+            <p class="benefit-desc">Strengthen communication between schools, teachers, and parents.</p>
+          </article>
 
-          <!-- Central Visual: Connected School Ecosystem Hub -->
-          <div class="ecosystem-hub-wrapper reveal-up" aria-hidden="true">
-            <div class="ecosystem-hub" id="ecosystem-hub">
-              <svg class="ecosystem-lines" viewBox="0 0 360 360" fill="none">
-                <circle cx="180" cy="180" r="132" stroke="#DCE6F7" stroke-width="1.2" stroke-dasharray="4 5"/>
-                <circle cx="180" cy="180" r="88" stroke="#E5ECF8" stroke-width="1.2"/>
-                <!-- Spokes connecting core to 6 stakeholder nodes -->
-                <line x1="180" y1="180" x2="84" y2="90" class="eco-spoke" data-spoke="time"/>
-                <line x1="180" y1="180" x2="48" y2="180" class="eco-spoke" data-spoke="efficiency"/>
-                <line x1="180" y1="180" x2="84" y2="270" class="eco-spoke" data-spoke="parents"/>
-                <line x1="180" y1="180" x2="276" y2="90" class="eco-spoke" data-spoke="visibility"/>
-                <line x1="180" y1="180" x2="312" y2="180" class="eco-spoke" data-spoke="finance"/>
-                <line x1="180" y1="180" x2="276" y2="270" class="eco-spoke" data-spoke="cloud"/>
-              </svg>
+          <article class="benefit-row reveal-up" style="--reveal-delay: 150ms;">
+            <span class="benefit-num">04</span>
+            <h3 class="benefit-title">Gain Better Visibility</h3>
+            <p class="benefit-desc">Access organized information, reports, and insights for informed decisions.</p>
+          </article>
 
-              <!-- Core Brand Node -->
-              <div class="ecosystem-core">
-                <img src="assets/favicon.png" alt="" width="56" height="56" loading="lazy" decoding="async">
-                <span>eduPulz Core</span>
-              </div>
+          <article class="benefit-row reveal-up" style="--reveal-delay: 200ms;">
+            <span class="benefit-num">05</span>
+            <h3 class="benefit-title">Simplify Financial Operations</h3>
+            <p class="benefit-desc">Improve fee collection, payment tracking, and financial transparency.</p>
+          </article>
 
-              <!-- 6 Surrounding Ecosystem Nodes -->
-              <div class="eco-node eco-node-tl" data-node="time">
-                <span>Admin Automation</span>
-              </div>
-              <div class="eco-node eco-node-ml" data-node="efficiency">
-                <span>Unified Campus</span>
-              </div>
-              <div class="eco-node eco-node-bl" data-node="parents">
-                <span>Parent Bridge</span>
-              </div>
-              <div class="eco-node eco-node-tr" data-node="visibility">
-                <span>Live Analytics</span>
-              </div>
-              <div class="eco-node eco-node-mr" data-node="finance">
-                <span>Smart Finance</span>
-              </div>
-              <div class="eco-node eco-node-br" data-node="cloud">
-                <span>24/7 Cloud Access</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right Column: Benefits 04 – 06 -->
-          <div class="benefits-column benefits-col-right">
-            <article class="benefit-item reveal-up" data-ecosystem-node="visibility">
-              <span class="benefit-num">04</span>
-              <div class="benefit-text">
-                <h3 class="benefit-title">Gain Better Visibility</h3>
-                <p class="benefit-desc">Access organized information, reports, and insights for informed decisions.</p>
-              </div>
-            </article>
-
-            <article class="benefit-item reveal-up" data-ecosystem-node="finance" style="--reveal-delay: 80ms;">
-              <span class="benefit-num">05</span>
-              <div class="benefit-text">
-                <h3 class="benefit-title">Simplify Financial Operations</h3>
-                <p class="benefit-desc">Improve fee collection, payment tracking, and financial transparency.</p>
-              </div>
-            </article>
-
-            <article class="benefit-item reveal-up" data-ecosystem-node="cloud" style="--reveal-delay: 160ms;">
-              <span class="benefit-num">06</span>
-              <div class="benefit-text">
-                <h3 class="benefit-title">Access Anytime, Anywhere</h3>
-                <p class="benefit-desc">Manage school activities through a convenient cloud-based platform.</p>
-              </div>
-            </article>
-          </div>
+          <article class="benefit-row reveal-up" style="--reveal-delay: 250ms;">
+            <span class="benefit-num">06</span>
+            <h3 class="benefit-title">Access Anytime, Anywhere</h3>
+            <p class="benefit-desc">Manage school activities through a convenient cloud-based platform.</p>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- ===================================================================
-         SECTION 06 – SCHOOL ERP MODULES
+         SECTION 06 – SCHOOL ERP MODULES (INTERACTIVE 3D FOLDERS)
          =================================================================== -->
     <section class="section modules-section" id="modules" aria-labelledby="modules-heading">
+      <div class="modules-ambient-glow" aria-hidden="true"></div>
       <div class="container">
         <div class="section-header section-header-center reveal-up">
-          <div class="eyebrow">COMPLETE ERP ECOSYSTEM</div>
+          <div class="eyebrow">OUR ERP MODULES</div>
           <h2 id="modules-heading" class="section-title">
-            One Platform. Every School Operation.
+            Everything Your School Needs. All in One Place.
           </h2>
           <p class="section-lead">
-            Explore an integrated collection of modules designed to simplify every aspect of school management.
+            Explore powerful, connected modules designed to simplify school administration, streamline daily operations and keep parents informed.
           </p>
         </div>
 
-        <!-- Categorized Interactive Filter Tabs -->
-        <div class="module-filter-bar reveal-up" role="tablist" aria-label="Filter School ERP Modules by Category">
-          <button type="button" class="module-filter-btn is-active" role="tab" aria-selected="true" data-module-filter="all">
-            All Modules <span class="filter-count">16</span>
+        <!-- Two Large 3D Dark Folder Cards -->
+        <div class="folders-showcase">
+          <!-- FOLDER 01 – ADMIN MODULES -->
+          <button
+            type="button"
+            class="folder-card folder-admin reveal-up"
+            id="module-reports"
+            data-open-folder="admin"
+            aria-haspopup="dialog"
+            aria-controls="modules-modal"
+          >
+            <!-- Physical Folder Backplate & Tab -->
+            <div class="folder-back" aria-hidden="true">
+              <span class="folder-tab">FOLDER 01</span>
+            </div>
+
+            <!-- Peeking Inner Document Sheets -->
+            <div class="folder-sheets" aria-hidden="true">
+              <div class="folder-sheet sheet-1">
+                <span>Attendance</span>
+              </div>
+              <div class="folder-sheet sheet-2">
+                <span>Fee Ledger</span>
+              </div>
+              <div class="folder-sheet sheet-3">
+                <span>Reports &amp; BI</span>
+              </div>
+            </div>
+
+            <!-- Dark 3D Front Cover -->
+            <div class="folder-front">
+              <div class="folder-glow" aria-hidden="true"></div>
+              <div class="folder-copy">
+                <h3 class="folder-title">ADMIN MODULES</h3>
+              </div>
+            </div>
           </button>
-          <button type="button" class="module-filter-btn" role="tab" aria-selected="false" data-module-filter="academics">
-            Students &amp; Academics
-          </button>
-          <button type="button" class="module-filter-btn" role="tab" aria-selected="false" data-module-filter="administration">
-            Staff &amp; Campus
-          </button>
-          <button type="button" class="module-filter-btn" role="tab" aria-selected="false" data-module-filter="finance">
-            Finance &amp; Operations
-          </button>
-          <button type="button" class="module-filter-btn" role="tab" aria-selected="false" data-module-filter="communication">
-            Insights &amp; Communication
-          </button>
-        </div>
 
-        <!-- 16 Integrated Modules Grid with Curated Visual Hierarchy -->
-        <div class="modules-grid" id="modules-grid">
-          <!-- 01. Student Admission Management (Featured Card) -->
-          <article class="module-card module-featured reveal-up" data-category="academics" data-open-demo="Student Admission Management">
-            <div class="module-card-top">
-              <div class="module-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16 21V19C16 16.8 14.2 15 12 15H6C3.8 15 2 16.8 2 19V21M9 11C11.2 11 13 9.2 13 7C13 4.8 11.2 3 9 3C6.8 3 5 4.8 5 7C5 9.2 6.8 11 9 11ZM19 8V14M16 11H22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <!-- FOLDER 02 – PARENT MODULES -->
+          <button
+            type="button"
+            class="folder-card folder-parent reveal-up"
+            style="--reveal-delay: 100ms;"
+            data-open-folder="parent"
+            aria-haspopup="dialog"
+            aria-controls="modules-modal"
+          >
+            <!-- Physical Folder Backplate & Tab -->
+            <div class="folder-back" aria-hidden="true">
+              <span class="folder-tab">FOLDER 02</span>
+            </div>
+
+            <!-- Peeking Inner Mobile/Report Sheets -->
+            <div class="folder-sheets" aria-hidden="true">
+              <div class="folder-sheet sheet-1">
+                <span>Live Bus</span>
               </div>
-              <span class="module-badge">Core Module</span>
-            </div>
-            <h3 class="module-title">Student Admission Management</h3>
-            <p class="module-desc">Streamline admission enquiries, digital application forms, document verification, and seat allocation.</p>
-            <div class="module-hover-detail">
-              <span class="detail-pill">Online Enquiry</span>
-              <span class="detail-pill">Auto Roll No.</span>
-              <span class="detail-cta">Preview →</span>
-            </div>
-          </article>
-
-          <!-- 02. Student Information Management -->
-          <article class="module-card reveal-up" data-category="academics" data-open-demo="Student Information Management">
-            <div class="module-card-top">
-              <div class="module-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="10.5" r="2.2" stroke="currentColor" stroke-width="1.7"/><path d="M6 16.2C6.6 14.7 7.7 14 9 14C10.3 14 11.4 14.7 12 16.2M14.5 9.5H18M14.5 13H17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              <div class="folder-sheet sheet-2">
+                <span>Exam Reports</span>
+              </div>
+              <div class="folder-sheet sheet-3">
+                <span>Parent App</span>
               </div>
             </div>
-            <h3 class="module-title">Student Information Management</h3>
-            <p class="module-desc">Maintain complete 360° student records, guardian contacts, health profiles, and certificates.</p>
-            <div class="module-hover-detail">
-              <span class="detail-pill">Digital Dossier</span>
-              <span class="detail-cta">Preview →</span>
-            </div>
-          </article>
 
-          <!-- 03. Attendance Management -->
-          <article class="module-card reveal-up" data-category="academics" data-open-demo="Attendance Management">
-            <div class="module-card-top">
-              <div class="module-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="16" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M8 3V6M16 3V6M8.5 13.5L11 16L16 11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <!-- Dark 3D Front Cover -->
+            <div class="folder-front">
+              <div class="folder-glow" aria-hidden="true"></div>
+              <div class="folder-copy">
+                <h3 class="folder-title">PARENT MODULES</h3>
               </div>
             </div>
-            <h3 class="module-title">Attendance Management</h3>
-            <p class="module-desc">Record daily or period-wise attendance with instant parent alerts and monthly registers.</p>
-            <div class="module-hover-detail">
-              <span class="detail-pill">Instant Alerts</span>
-              <span class="detail-cta">Preview →</span>
-            </div>
-          </article>
-
-          <!-- 04. Fee Management (Featured Card) -->
-          <article class="module-card module-featured module-accent reveal-up" data-category="finance" data-open-demo="Fee Management">
-            <div class="module-card-top">
-              <div class="module-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M2.5 9.5H21.5M6.5 14.5H11.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-              </div>
-              <span class="module-badge badge-warm">Finance Hub</span>
-            </div>
-            <h3 class="module-title">Fee Management</h3>
-            <p class="module-desc">Configure flexible fee structures, concessions, online payment gateways, instant receipts, and defaulters lists.</p>
-            <div class="module-hover-detail">
-              <span class="detail-pill">Online Gateway</span>
-              <span class="detail-pill">Auto Receipts</span>
-              <span class="detail-cta">Preview →</span>
-            </div>
-          </article>
-
-          <!-- 05. Examination Management -->
-          <article class="module-card reveal-up" data-category="academics" data-open-demo="Examination Management">
-            <div class="module-card-top">
-              <div class="module-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5H7C5.9 5 5 5.9 5 7V19C5 20.1 5.9 21 7 21H17C18.1 21 19 20.1 19 19V7C19 5.9 18.1 5 17 5H15M9 5C9 3.9 9.9 3 11 3H13C14.1 3 15 3.9 15 5M9 5H15M9 12H15M9 16H13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-              </div>
-            </div>
-            <h3 class="module-title">Examination Management</h3>
-            <p class="module-desc">Schedule exams, enter subject marks effortlessly, and publish customizable report cards.</p>
-            <div class="module-hover-detail">
-              <span class="detail-pill">Report Cards</span>
-              <span class="detail-cta">Preview →</span>
-            </div>
-          </article>
-
-          <!-- 06. Homework Management -->
-          <article class="module-card reveal-up" data-category="academics" data-open-demo="Homework Management">
-            <div class="module-card-top">
-              <div class="module-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5.5C4 4.4 4.9 3.5 6 3.5H18C19.1 3.5 20 4.4 20 5.5V18.5C20 19.6 19.1 20.5 18 20.5H6C4.9 20.5 4 19.6 4 18.5V5.5Z" stroke="currentColor" stroke-width="1.8"/><path d="M8 8.5H16M8 12.5H16M8 16.5H12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-              </div>
-            </div>
-            <h3 class="module-title">Homework Management</h3>
-            <p class="module-desc">Assign daily classwork, homework attachments, and study notes directly to students and parents.</p>
-            <div class="module-hover-detail">
-              <span class="detail-pill">Digital Diary</span>
-              <span class="detail-cta">Preview →</span>
-            </div>
-          </article>
-
-          <!-- 07. Timetable Management -->
-          <article class="module-card reveal-up" data-category="academics" data-open-demo="Timetable Management">
-            <div class="module-card-top">
-              <div class="module-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12L15.2 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-              </div>
-            </div>
-            <h3 class="module-title">Timetable Management</h3>
-            <p class="module-desc">Build conflict-free class schedules and manage teacher substitutions with ease.</p>
-            <div class="module-hover-detail">
-              <span class="detail-pill">Auto Substitution</span>
-              <span class="detail-cta">Preview →</span>
-            </div>
-          </article>
-
-          <!-- 08. Staff Management -->
-          <article class="module-card reveal-up" data-category="administration" data-open-demo="Staff Management">
-            <div class="module-card-top">
-              <div class="module-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="9" cy="7.5" r="3" stroke="currentColor" stroke-width="1.8"/><circle cx="16.5" cy="9" r="2.3" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 19C4.4 16.1 6.4 14.8 9 14.8C11.6 14.8 13.6 16.1 14.5 19M15 14.8C17.2 14.9 18.9 16.1 19.8 18.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-              </div>
-            </div>
-            <h3 class="module-title">Staff Management</h3>
-            <p class="module-desc">Centralize teaching and non-teaching staff profiles, roles, attendance, and departmental records.</p>
-            <div class="module-hover-detail">
-              <span class="detail-pill">HR Directory</span>
-              <span class="detail-cta">Preview →</span>
-            </div>
-          </article>
-
-          <!-- 09. Leave Management -->
-          <article class="module-card reveal-up" data-category="administration" data-open-demo="Leave Management">
-            <div class="module-card-top">
-              <div class="module-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 12H15.5M12.5 9L15.5 12L12.5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </div>
-            </div>
-            <h3 class="module-title">Leave Management</h3>
-            <p class="module-desc">Digitize student and staff leave requests with instant multi-level approval workflows.</p>
-            <div class="module-hover-detail">
-              <span class="detail-pill">1-Click Approval</span>
-              <span class="detail-cta">Preview →</span>
-            </div>
-          </article>
-
-          <!-- 10. Library Management -->
-          <article class="module-card reveal-up" data-category="administration" data-open-demo="Library Management">
-            <div class="module-card-top">
-              <div class="module-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 6.5C10.2 5.2 7.5 4.8 4.5 5.2V18.5C7.5 18.1 10.2 18.5 12 19.8M12 6.5C13.8 5.2 16.5 4.8 19.5 5.2V18.5C16.5 18.1 13.8 18.5 12 19.8M12 6.5V19.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </div>
-            </div>
-            <h3 class="module-title">Library Management</h3>
-            <p class="module-desc">Catalog books, manage barcode issue and return cycles, and track overdue library items.</p>
-            <div class="module-hover-detail">
-              <span class="detail-pill">Book Catalog</span>
-              <span class="detail-cta">Preview →</span>
-            </div>
-          </article>
-
-          <!-- 11. Transport Management -->
-          <article class="module-card reveal-up" id="feature-transport" data-category="administration" data-open-demo="Transport Management">
-            <div class="module-card-top">
-              <div class="module-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="4" width="16" height="13" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M4 10.5H20M7.5 17V19.5M16.5 17V19.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-              </div>
-            </div>
-            <h3 class="module-title">Transport Management</h3>
-            <p class="module-desc">Organize bus routes, stop mappings, fleet compliance, driver details, and live transport updates.</p>
-            <div class="module-hover-detail">
-              <span class="detail-pill">Fleet &amp; Routes</span>
-              <span class="detail-cta">Preview →</span>
-            </div>
-          </article>
-
-          <!-- 12. Inventory Management -->
-          <article class="module-card reveal-up" data-category="finance" data-open-demo="Inventory Management">
-            <div class="module-card-top">
-              <div class="module-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3L20 7.5V16.5L12 21L4 16.5V7.5L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 12L20 7.5M12 12L4 7.5M12 12V21" stroke="currentColor" stroke-width="1.8"/></svg>
-              </div>
-            </div>
-            <h3 class="module-title">Inventory Management</h3>
-            <p class="module-desc">Track campus assets, lab equipment, uniforms, stationery stock, and vendor purchase orders.</p>
-            <div class="module-hover-detail">
-              <span class="detail-pill">Stock Ledger</span>
-              <span class="detail-cta">Preview →</span>
-            </div>
-          </article>
-
-          <!-- 13. Expense Management -->
-          <article class="module-card reveal-up" data-category="finance" data-open-demo="Expense Management">
-            <div class="module-card-top">
-              <div class="module-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7H20M4 12H14M4 17H11M17 14L20 17L17 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </div>
-            </div>
-            <h3 class="module-title">Expense Management</h3>
-            <p class="module-desc">Record daily institutional vouchers, operational expenses, and category-wise budget tracking.</p>
-            <div class="module-hover-detail">
-              <span class="detail-pill">Voucher Audit</span>
-              <span class="detail-cta">Preview →</span>
-            </div>
-          </article>
-
-          <!-- 14. Reports & Analytics (Featured Card) -->
-          <article class="module-card module-featured reveal-up" data-category="communication" id="module-reports" data-open-demo="Reports & Analytics">
-            <div class="module-card-top">
-              <div class="module-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 19.5H20M6.5 16V11M11.5 16V6M16.5 16V9" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
-              </div>
-              <span class="module-badge">Executive BI</span>
-            </div>
-            <h3 class="module-title">Reports &amp; Analytics</h3>
-            <p class="module-desc">Generate instant MIS reports across admissions, attendance, fee collections, and academic performance.</p>
-            <div class="module-hover-detail">
-              <span class="detail-pill">Export Excel/PDF</span>
-              <span class="detail-pill">Live Dashboards</span>
-              <span class="detail-cta">Preview →</span>
-            </div>
-          </article>
-
-          <!-- 15. Parent Communication -->
-          <article class="module-card reveal-up" data-category="communication" data-open-demo="Parent Communication">
-            <div class="module-card-top">
-              <div class="module-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7.5 9.5H16.5M7.5 13.5H13M5 4.5H19C20.1 4.5 21 5.4 21 6.5V15.5C21 16.6 20.1 17.5 19 17.5H9L4.5 20.5V6.5C4.5 5.4 4.2 4.5 5 4.5Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </div>
-            </div>
-            <h3 class="module-title">Parent Communication</h3>
-            <p class="module-desc">Connect educators and families through two-way updates, academic progress feeds, and event calendars.</p>
-            <div class="module-hover-detail">
-              <span class="detail-pill">Mobile App</span>
-              <span class="detail-cta">Preview →</span>
-            </div>
-          </article>
-
-          <!-- 16. School Notifications -->
-          <article class="module-card reveal-up" data-category="communication" data-open-demo="School Notifications">
-            <div class="module-card-top">
-              <div class="module-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4C8.9 4 6.5 6.4 6.5 9.5V14L4.8 16.5H19.2L17.5 14V9.5C17.5 6.4 15.1 4 12 4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.8 19C10.3 19.8 11.1 20.3 12 20.3C12.9 20.3 13.7 19.8 14.2 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-              </div>
-            </div>
-            <h3 class="module-title">School Notifications</h3>
-            <p class="module-desc">Broadcast urgent circulars, holiday alerts, fee reminders, and exam schedules in seconds.</p>
-            <div class="module-hover-detail">
-              <span class="detail-pill">Push &amp; SMS</span>
-              <span class="detail-cta">Preview →</span>
-            </div>
-          </article>
-        </div>
-
-        <div class="modules-footer-cta reveal-up">
-          <button type="button" class="inline-explore-link btn-link-reset" data-open-demo="Explore All Modules">
-            <span>Explore All Modules</span>
-            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
-              <path d="M4.5 10H15.5M15.5 10L10.75 5.25M15.5 10L10.75 14.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
           </button>
         </div>
       </div>
@@ -1648,55 +1370,31 @@
     <section class="cta-section" id="demo-cta" aria-labelledby="cta-heading">
       <div class="container">
         <div class="cta-banner reveal-up">
-          <!-- Geometric Architectural SVG & Floating UI Accents -->
+          <!-- Subtle Architectural SVG Accents -->
           <div class="cta-decor" aria-hidden="true">
             <svg class="cta-arcs" viewBox="0 0 1200 460" fill="none">
-              <circle cx="1060" cy="70" r="240" stroke="rgba(255,255,255,0.09)" stroke-width="1.5"/>
-              <circle cx="1060" cy="70" r="350" stroke="rgba(255,255,255,0.06)" stroke-width="1.5" stroke-dasharray="6 8"/>
-              <circle cx="120" cy="400" r="220" stroke="rgba(255,255,255,0.07)" stroke-width="1.5"/>
+              <circle cx="1060" cy="70" r="240" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+              <circle cx="1060" cy="70" r="350" stroke="rgba(255,255,255,0.04)" stroke-width="1.5" stroke-dasharray="6 8"/>
             </svg>
-
-            <div class="cta-float-widget cta-widget-left">
-              <span class="cta-widget-dot"></span>
-              <div>
-                <strong>Campus Ready</strong>
-                <span>Cloud Setup &amp; Staff Training</span>
-              </div>
-            </div>
-
-            <div class="cta-float-widget cta-widget-right">
-              <span class="cta-widget-badge">16+</span>
-              <div>
-                <strong>Unified Modules</strong>
-                <span>Admissions to Analytics</span>
-              </div>
-            </div>
           </div>
 
           <div class="cta-banner-content">
-            <div class="cta-eyebrow">YOUR SCHOOL'S DIGITAL TRANSFORMATION STARTS HERE</div>
+            <div class="eyebrow eyebrow-dark">START YOUR DIGITAL TRANSFORMATION</div>
             <h2 id="cta-heading" class="cta-title">
-              Ready to Make Your School Smarter?
+              Ready to Upgrade Your School Operations?
             </h2>
             <p class="cta-description">
-              Experience how eduPulz can simplify school operations, connect your school community, and transform everyday management.
+              Book a personalized live walkthrough and see how eduPulz unifies admissions, attendance, fees, exams, and parent communication.
             </p>
+          </div>
 
-            <div class="cta-button-group">
-              <button type="button" class="btn btn-accent btn-lg magnetic-btn" data-open-demo="Bottom CTA Banner">
-                <span>Book Your Free Demo</span>
-                <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                  <path d="M4.5 10H15.5M15.5 10L10.75 5.25M15.5 10L10.75 14.75" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </button>
-
-              <a href="tel:+919840962424" class="btn btn-glass-light btn-lg">
-                <svg class="btn-icon-left" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                  <path d="M4.2 3.5H7.3L8.8 7.2L6.8 8.6C7.8 10.6 9.4 12.2 11.4 13.2L12.8 11.2L16.5 12.7V15.8C16.5 16.6 15.8 17.2 15 17.2C8.9 16.8 3.2 11.1 2.8 5C2.8 4.2 3.4 3.5 4.2 3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-                <span>Talk to Our Team</span>
-              </a>
-            </div>
+          <div class="cta-button-group">
+            <button type="button" class="btn btn-accent btn-lg magnetic-btn" data-open-demo="Bottom CTA Banner">
+              <span>Book Your Free Demo</span>
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 10H15.5M15.5 10L10.75 5.25M15.5 10L10.75 14.75" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
           </div>
         </div>
       </div>
@@ -1722,20 +1420,26 @@
             >
           </a>
           <p class="footer-brand-desc">
-            An intelligent School ERP platform designed to simplify school management and empower educational institutions.
+            Next-generation cloud ERP &amp; mobile app platform empowering modern schools with automated operations, smart analytics, and seamless parent engagement.
           </p>
           <div class="footer-socials" aria-label="eduPulz Social Media">
-            <a href="https://edupulz.com/" class="social-link" aria-label="eduPulz on LinkedIn" rel="noopener">
-              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5.5 7.8V15M5.5 5.2V5.25M9.2 15V11.1C9.2 9.6 10.1 8.7 11.5 8.7C12.9 8.7 13.7 9.6 13.7 11.1V15M9.2 7.8V15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <a href="https://www.facebook.com/edupulz/" class="social-link" aria-label="eduPulz on Facebook" target="_blank" rel="noopener noreferrer">
+              <img src="assets/social/facebook.png" alt="Facebook" width="22" height="22" loading="lazy" decoding="async">
             </a>
-            <a href="https://edupulz.com/" class="social-link" aria-label="eduPulz on X (Twitter)" rel="noopener">
-              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 4.5L15.5 15.5M15.2 4.5L4.8 15.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <a href="https://www.instagram.com/edupulz_/" class="social-link" aria-label="eduPulz on Instagram" target="_blank" rel="noopener noreferrer">
+              <img src="assets/social/instagram.png" alt="Instagram" width="22" height="22" loading="lazy" decoding="async">
             </a>
-            <a href="https://edupulz.com/" class="social-link" aria-label="eduPulz on Facebook" rel="noopener">
-              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M11.5 16V10.5H13.6L14 8H11.5V6.6C11.5 5.9 11.8 5.4 12.8 5.4H14V3.2C13.5 3.1 12.9 3 12.1 3C10.2 3 9 4.1 9 6.3V8H7V10.5H9V16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <a href="https://www.linkedin.com/in/edupulz/" class="social-link" aria-label="eduPulz on LinkedIn" target="_blank" rel="noopener noreferrer">
+              <img src="assets/social/linkedin.png" alt="LinkedIn" width="22" height="22" loading="lazy" decoding="async">
             </a>
-            <a href="https://edupulz.com/" class="social-link" aria-label="eduPulz on Instagram" rel="noopener">
-              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="13" height="13" rx="3.8" stroke="currentColor" stroke-width="1.6"/><circle cx="10" cy="10" r="2.8" stroke="currentColor" stroke-width="1.6"/><circle cx="13.8" cy="6.2" r="0.8" fill="currentColor"/></svg>
+            <a href="https://x.com/eduPulz_" class="social-link" aria-label="eduPulz on X" target="_blank" rel="noopener noreferrer">
+              <img src="assets/social/x.png" alt="X" width="22" height="22" loading="lazy" decoding="async">
+            </a>
+            <a href="https://www.threads.com/@edupulz_" class="social-link" aria-label="eduPulz on Threads" target="_blank" rel="noopener noreferrer">
+              <img src="assets/social/threads.png" alt="Threads" width="22" height="22" loading="lazy" decoding="async">
+            </a>
+            <a href="https://www.youtube.com/@eduPulz" class="social-link" aria-label="eduPulz on YouTube" target="_blank" rel="noopener noreferrer">
+              <img src="assets/social/youtube.png" alt="YouTube" width="22" height="22" loading="lazy" decoding="async">
             </a>
           </div>
         </div>
@@ -1745,36 +1449,77 @@
           <h3 class="footer-heading">Quick Links</h3>
           <ul class="footer-links">
             <li><a href="#home">Home</a></li>
-            <li><a href="#about">About Us</a></li>
-            <li><a href="#features">Admin Features</a></li>
-            <li><a href="#parent-app">Parent App</a></li>
-            <li><a href="#contact" data-open-demo="Footer Contact Us">Contact Us</a></li>
+            <li><a href="about-us.html">About eduPulz</a></li>
+            <li><a href="#modules">Modules</a></li>
+            <li><a href="best-school-management-software.html">Best School ERP</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#demo-cta" data-open-demo="Footer Schedule a Demo">Schedule a Demo</a></li>
           </ul>
         </div>
 
-        <!-- Column 3 – School ERP -->
+        <!-- Column 3 – Download App -->
         <div class="footer-col">
-          <h3 class="footer-heading">School ERP</h3>
-          <ul class="footer-links">
-            <li><a href="#feature-student">Student Management</a></li>
-            <li><a href="#feature-attendance">Attendance Management</a></li>
-            <li><a href="#feature-fee">Fee Management</a></li>
-            <li><a href="#feature-exam">Examination Management</a></li>
-            <li><a href="#feature-transport">Transport Management</a></li>
-            <li><a href="#module-reports">Reports &amp; Analytics</a></li>
-          </ul>
+          <h3 class="footer-heading">Download App</h3>
+          <p class="footer-app-desc">
+            Access school management &amp; parent updates on the go. Available for iOS &amp; Android.
+          </p>
+          <div class="footer-store-badges">
+            <a
+              href="https://play.google.com/store/apps/details?id=com.vijayantech.class_connect_admin"
+              class="store-badge-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Get eduPulz on Google Play"
+            >
+              <svg class="store-badge-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M4.2 2.8L14.5 12L4.2 21.2C3.8 20.8 3.6 20.2 3.6 19.5V4.5C3.6 3.8 3.8 3.2 4.2 2.8Z" fill="#00D2FF"/>
+                <path d="M17.8 9.2L14.5 12L4.2 2.8C4.6 2.4 5.3 2.4 6 2.8L17.8 9.2Z" fill="#00F076"/>
+                <path d="M17.8 14.8L6 21.2C5.3 21.6 4.6 21.6 4.2 21.2L14.5 12L17.8 14.8Z" fill="#FF3A44"/>
+                <path d="M20.4 10.6C21.2 11.1 21.2 12.9 20.4 13.4L17.8 14.8L14.5 12L17.8 9.2L20.4 10.6Z" fill="#FFD500"/>
+              </svg>
+              <span class="store-badge-text">
+                <small>GET IT ON</small>
+                <strong>Google Play</strong>
+              </span>
+            </a>
+
+            <a
+              href="https://apps.apple.com/in/app/edu-pulz/id6818633621"
+              class="store-badge-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Download eduPulz on the App Store"
+            >
+              <svg class="store-badge-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M16.7 12.6C16.7 10.3 18.6 9.1 18.7 9C17.6 7.4 15.9 7.2 15.3 7.1C13.9 7 12.5 8 11.8 8C11.1 8 10 7.1 8.8 7.1C7.3 7.1 5.9 8 5.1 9.4C3.5 12.2 4.7 16.3 6.2 18.5C7 19.6 7.9 20.8 9 20.8C10.1 20.7 10.6 20.1 11.9 20.1C13.2 20.1 13.6 20.8 14.8 20.8C16 20.8 16.8 19.7 17.5 18.6C18.4 17.3 18.7 16.1 18.8 16C18.7 16 16.7 15.2 16.7 12.6ZM14.3 5.5C14.9 4.7 15.4 3.7 15.2 2.6C14.3 2.6 13.1 3.2 12.5 4C11.9 4.7 11.4 5.7 11.6 6.8C12.7 6.9 13.7 6.2 14.3 5.5Z"/>
+              </svg>
+              <span class="store-badge-text">
+                <small>DOWNLOAD ON THE</small>
+                <strong>App Store</strong>
+              </span>
+            </a>
+          </div>
         </div>
 
-        <!-- Column 4 – Verified Contact Information -->
+        <!-- Column 4 – Contact & Location -->
         <div class="footer-col">
-          <h3 class="footer-heading">Contact</h3>
+          <h3 class="footer-heading">Contact &amp; Location</h3>
           <ul class="footer-contact-list">
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none"><path d="M10 17C10 17 15.2 12.4 15.2 8.2C15.2 5.3 12.9 3 10 3C7.1 3 4.8 5.3 4.8 8.2C4.8 12.4 10 17 10 17Z" stroke="currentColor" stroke-width="1.6"/><circle cx="10" cy="8.2" r="2" stroke="currentColor" stroke-width="1.6"/></svg>
+              </span>
+              <div>
+                <span class="contact-label">CORPORATE OFFICE</span>
+                <span>No. 60, First Floor, 6th Street,<br>Kumarasamy Nagar, Sholinganallur,<br>Chennai – 600119, Tamil Nadu, India</span>
+              </div>
+            </li>
             <li>
               <span class="contact-icon" aria-hidden="true">
                 <svg viewBox="0 0 20 20" fill="none"><path d="M4.2 3.5H7.3L8.8 7.2L6.8 8.6C7.8 10.6 9.4 12.2 11.4 13.2L12.8 11.2L16.5 12.7V15.8C16.5 16.6 15.8 17.2 15 17.2C8.9 16.8 3.2 11.1 2.8 5C2.8 4.2 3.4 3.5 4.2 3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </span>
               <div>
-                <span class="contact-label">Phone</span>
+                <span class="contact-label">PHONE SUPPORT</span>
                 <div class="contact-phones">
                   <a href="tel:+919840962424">+91 98409 62424</a>
                   <span aria-hidden="true">/</span>
@@ -1787,17 +1532,8 @@
                 <svg viewBox="0 0 20 20" fill="none"><rect x="2.8" y="4.5" width="14.4" height="11" rx="2.2" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 5.8L10 10.5L16.5 5.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </span>
               <div>
-                <span class="contact-label">Email</span>
+                <span class="contact-label">EMAIL SUPPORT</span>
                 <a href="mailto:support@edupulz.com">support@edupulz.com</a>
-              </div>
-            </li>
-            <li>
-              <span class="contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 20 20" fill="none"><path d="M10 17C10 17 15.2 12.4 15.2 8.2C15.2 5.3 12.9 3 10 3C7.1 3 4.8 5.3 4.8 8.2C4.8 12.4 10 17 10 17Z" stroke="currentColor" stroke-width="1.6"/><circle cx="10" cy="8.2" r="2" stroke="currentColor" stroke-width="1.6"/></svg>
-              </span>
-              <div>
-                <span class="contact-label">Corporate Office</span>
-                <span>Chennai, Tamil Nadu, India.</span>
               </div>
             </li>
           </ul>
@@ -1840,52 +1576,45 @@
         <input type="hidden" id="demo-interest" name="interest" value="Complete School ERP">
 
         <div class="form-row-2">
-          <div class="form-field">
+          <div class="floating-field">
+            <input type="text" id="demo-name" name="name" placeholder=" " required autocomplete="name">
             <label for="demo-name">Your Full Name <span aria-hidden="true">*</span></label>
-            <input type="text" id="demo-name" name="name" placeholder="e.g., Dr. R. Karthikeyan" required autocomplete="name">
           </div>
-          <div class="form-field">
-            <label for="demo-role">Role at Institution</label>
+          <div class="floating-field">
             <select id="demo-role" name="role">
               <option value="Correspondent / Chairman">Correspondent / Chairman</option>
               <option value="Principal / Vice Principal">Principal / Vice Principal</option>
               <option value="Administrator / ERP Coordinator">Administrator / ERP Coordinator</option>
               <option value="Other">Other</option>
             </select>
+            <label for="demo-role">Role at Institution</label>
           </div>
         </div>
 
-        <div class="form-field">
+        <div class="floating-field">
+          <input type="text" id="demo-school" name="school" placeholder=" " required autocomplete="organization">
           <label for="demo-school">School / Institution Name <span aria-hidden="true">*</span></label>
-          <input type="text" id="demo-school" name="school" placeholder="Enter your school name &amp; city" required autocomplete="organization">
         </div>
 
         <div class="form-row-2">
-          <div class="form-field">
+          <div class="floating-field">
+            <input type="tel" id="demo-phone" name="phone" placeholder=" " required autocomplete="tel">
             <label for="demo-phone">Phone / WhatsApp <span aria-hidden="true">*</span></label>
-            <input type="tel" id="demo-phone" name="phone" placeholder="+91 98409 XXXXX" required autocomplete="tel">
           </div>
-          <div class="form-field">
+          <div class="floating-field">
+            <input type="email" id="demo-email" name="email" placeholder=" " autocomplete="email">
             <label for="demo-email">Official Email</label>
-            <input type="email" id="demo-email" name="email" placeholder="principal@school.edu.in" autocomplete="email">
           </div>
         </div>
 
         <p class="form-error-msg" id="demo-form-error" role="alert" hidden></p>
 
         <button type="submit" class="btn btn-accent btn-lg btn-full">
-          <span>Schedule My Free School Demo</span>
+          <span>Book an Live Demo</span>
           <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
             <path d="M4.5 10H15.5M15.5 10L10.75 5.25M15.5 10L10.75 14.75" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </button>
-
-        <div class="demo-direct-bar">
-          <span>Prefer speaking directly?</span>
-          <a href="tel:+919840962424">+91 98409 62424</a>
-          <span aria-hidden="true">•</span>
-          <a href="mailto:support@edupulz.com">support@edupulz.com</a>
-        </div>
       </form>
 
       <!-- Confirmation State -->
@@ -1907,7 +1636,55 @@
     </div>
   </div>
 
+  <!-- =====================================================================
+       INTERACTIVE MODULES BENTO POPUP MODAL
+       ===================================================================== -->
+  <div class="modules-modal-backdrop" id="modules-modal" role="dialog" aria-modal="true" aria-labelledby="modules-modal-title" aria-hidden="true">
+    <div class="modules-modal-dialog">
+      <div class="modules-modal-header">
+        <div>
+          <span class="modules-modal-eyebrow" id="modules-modal-eyebrow">EXPLORE OUR MODULES</span>
+          <h2 class="modules-modal-title" id="modules-modal-title">Everything Your School Needs, All in One Place.</h2>
+          <p class="modules-modal-desc" id="modules-modal-desc">
+            Hover or tap any module to preview capabilities and jump directly to its workflow.
+          </p>
+        </div>
+        <button type="button" class="modules-modal-close" id="modules-modal-close" aria-label="Close modules popup">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modules-modal-body" id="modules-modal-body">
+        <div class="bento-modal-grid" id="bento-modal-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       LEGAL DOCUMENTS MODAL (PRIVACY POLICY & TERMS OF SERVICE)
+       ===================================================================== -->
+  <div class="modules-modal-backdrop" id="legal-modal" role="dialog" aria-modal="true" aria-labelledby="legal-modal-title" aria-hidden="true">
+    <div class="modules-modal-dialog legal-modal-dialog">
+      <div class="modules-modal-header">
+        <div>
+          <span class="modules-modal-eyebrow" id="legal-modal-eyebrow">LEGAL INFORMATION</span>
+          <h2 class="modules-modal-title" id="legal-modal-title">eduPulz Privacy Policy &amp; Data Security</h2>
+          <p class="modules-modal-desc" id="legal-modal-updated">Last Updated: December 2025</p>
+        </div>
+        <button type="button" class="modules-modal-close" id="legal-modal-close" aria-label="Close legal document">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modules-modal-body legal-modal-body" id="legal-modal-body"></div>
+    </div>
+  </div>
+
   <!-- Scripts -->
-  <script src="script.js" defer></script>
+  <script src="js/script.js" defer></script>
 </body>
 </html>

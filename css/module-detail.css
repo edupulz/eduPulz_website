@@ -1,0 +1,410 @@
+/* ==========================================================================
+   eduPulz – Individual Module Page Stylesheet
+   Extends css/style.css design tokens, fonts, colors, shadows, and animations.
+   ========================================================================== */
+
+.mod-hero {
+  position: relative;
+  padding-top: calc(var(--header-height) + clamp(36px, 4.8vw, 68px));
+  padding-bottom: clamp(48px, 6vw, 80px);
+  background:
+    radial-gradient(88% 58% at 50% 100%, rgba(124, 179, 245, 0.42) 0%, rgba(173, 211, 250, 0.22) 44%, rgba(255, 255, 255, 0) 80%),
+    linear-gradient(180deg, #FFFFFF 0%, #F5F9FF 58%, #E3EFFD 100%);
+  overflow: hidden;
+}
+
+.mod-hero-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.mod-hero-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 18px;
+  margin-bottom: 22px;
+}
+
+.mod-hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 12px;
+}
+
+.mod-hero-pager {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.mod-pager-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 13px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(50, 82, 152, 0.16);
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ink-heading);
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.mod-pager-pill:hover {
+  border-color: var(--brand-blue);
+  color: var(--brand-blue);
+  background: #FFFFFF;
+  transform: translateY(-1px);
+}
+
+.mod-breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(50, 82, 152, 0.14);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.mod-breadcrumb a {
+  color: var(--brand-blue);
+  transition: color 0.2s ease;
+}
+
+.mod-breadcrumb a:hover {
+  color: var(--brand-accent);
+}
+
+.mod-cat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  background: var(--brand-blue-wash);
+  border: 1px solid rgba(50, 82, 152, 0.16);
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--brand-blue);
+}
+
+.mod-cat-pill.is-parent {
+  background: var(--brand-accent-soft);
+  border-color: rgba(212, 58, 42, 0.2);
+  color: var(--brand-accent);
+}
+
+.mod-hero-title {
+  font-size: clamp(2.15rem, 4vw, 3.4rem);
+  font-weight: 800;
+  line-height: 1.09;
+  letter-spacing: -0.035em;
+  color: var(--ink-navy);
+  max-width: 840px;
+  margin-bottom: 18px;
+  text-wrap: balance;
+}
+
+.mod-hero-overview {
+  font-size: clamp(1.04rem, 1.3vw, 1.16rem);
+  line-height: 1.72;
+  color: var(--ink-body);
+  max-width: 760px;
+  margin-bottom: 28px;
+}
+
+.mod-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+/* --------------------------------------------------------------------------
+   2. KEY BENEFITS SECTION
+   -------------------------------------------------------------------------- */
+.mod-section {
+  position: relative;
+  padding-block: clamp(48px, 5.8vw, 80px);
+  background: #FFFFFF;
+}
+
+.mod-section--tinted {
+  background: linear-gradient(180deg, #F8FAFE 0%, #FFFFFF 100%);
+}
+
+.mod-section-head {
+  max-width: 700px;
+  margin-bottom: clamp(28px, 3.6vw, 44px);
+}
+
+.mod-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.mod-benefit-card {
+  padding: 28px 26px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(160deg, #FFFFFF 0%, #F8FAFE 100%);
+  border: 1px solid rgba(50, 82, 152, 0.14);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.3s var(--ease-out-expo), border-color 0.25s ease, box-shadow 0.3s ease;
+}
+
+.mod-benefit-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(50, 82, 152, 0.28);
+  box-shadow: var(--shadow-md);
+}
+
+.mod-benefit-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--brand-blue-wash);
+  color: var(--brand-blue);
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.mod-benefit-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--ink-navy);
+  margin-bottom: 8px;
+}
+
+.mod-benefit-card p {
+  font-size: 0.96rem;
+  line-height: 1.64;
+  color: var(--ink-body);
+}
+
+/* --------------------------------------------------------------------------
+   3. FEATURE HIGHLIGHTS SPLIT
+   -------------------------------------------------------------------------- */
+.mod-features-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  align-items: center;
+  gap: clamp(32px, 4.5vw, 64px);
+}
+
+.mod-features-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 20px;
+}
+
+.mod-feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 15px 18px;
+  border-radius: 15px;
+  background: #FFFFFF;
+  border: 1px solid rgba(50, 82, 152, 0.12);
+  box-shadow: var(--shadow-xs);
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--ink-heading);
+  line-height: 1.5;
+}
+
+.mod-feature-icon {
+  width: 22px;
+  height: 22px;
+  color: var(--brand-blue);
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.mod-feature-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* Right Preview Card */
+.mod-preview-card {
+  padding: 30px 28px;
+  border-radius: 24px;
+  background: linear-gradient(155deg, #0D182E 0%, #182C59 100%);
+  color: #FFFFFF;
+  box-shadow: var(--shadow-lg);
+}
+
+.mod-preview-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.mod-preview-badge {
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 5px 11px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.12);
+  color: #B4D6FA;
+}
+
+.mod-preview-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #6EE7B7;
+}
+
+.mod-preview-live span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #34D399;
+}
+
+.mod-preview-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.36rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin-bottom: 10px;
+}
+
+.mod-preview-desc {
+  font-size: 0.94rem;
+  line-height: 1.62;
+  color: rgba(226, 232, 240, 0.86);
+  margin-bottom: 22px;
+}
+
+.mod-preview-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.mod-preview-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.86rem;
+}
+
+.mod-preview-row strong {
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.mod-preview-row span {
+  color: #93BDF9;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+/* --------------------------------------------------------------------------
+   4. PREVIOUS / NEXT MODULE PAGER
+   -------------------------------------------------------------------------- */
+.mod-pager-section {
+  padding-block: 0 clamp(44px, 5vw, 68px);
+  background: #FFFFFF;
+}
+
+.mod-pager-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.mod-pager-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 22px 24px;
+  border-radius: var(--radius-md);
+  background: var(--surface-subtle);
+  border: 1px solid rgba(50, 82, 152, 0.13);
+  transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.mod-pager-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(50, 82, 152, 0.3);
+  background: #FFFFFF;
+}
+
+.mod-pager-card--next {
+  text-align: right;
+  align-items: flex-end;
+}
+
+.mod-pager-dir {
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--brand-blue);
+}
+
+.mod-pager-name {
+  font-family: var(--font-display);
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--ink-navy);
+}
+
+/* --------------------------------------------------------------------------
+   5. RESPONSIVE BREAKPOINTS
+   -------------------------------------------------------------------------- */
+@media (max-width: 1140px) {
+  .mod-features-split {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .mod-benefits-grid,
+  .mod-features-list,
+  .mod-pager-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mod-pager-card--next {
+    text-align: left;
+    align-items: flex-start;
+  }
+}
