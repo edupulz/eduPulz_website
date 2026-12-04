@@ -14,15 +14,30 @@
   const header = document.getElementById('site-header');
   const heroVisual = document.querySelector('[data-hero-parallax]');
   let scrollTicking = false;
+  let lastScrollY = window.scrollY || window.pageYOffset || 0;
 
   const updateOnScroll = () => {
-    const scrollY = window.scrollY || window.pageYOffset;
+    const scrollY = Math.max(0, window.scrollY || window.pageYOffset || 0);
     const isScrolled = scrollY > 24;
 
     if (header) {
       header.classList.toggle('is-scrolled', isScrolled);
+
+      const menuOrModalOpen =
+        document.body.classList.contains('menu-open') ||
+        document.body.classList.contains('modal-open') ||
+        Boolean(header.querySelector('.nav-item-has-mega.is-open'));
+
+      if (scrollY <= 80 || menuOrModalOpen) {
+        header.classList.remove('is-hidden');
+      } else if (scrollY > lastScrollY + 6 && scrollY > 90) {
+        header.classList.add('is-hidden');
+      } else if (scrollY < lastScrollY - 6) {
+        header.classList.remove('is-hidden');
+      }
     }
     document.body.classList.toggle('header-scrolled', isScrolled);
+    lastScrollY = scrollY;
 
     if (heroVisual && !prefersReducedMotion && window.innerWidth > 1140 && scrollY < 800) {
       const offset = Math.min(scrollY * 0.045, 28);

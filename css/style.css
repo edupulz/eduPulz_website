@@ -457,11 +457,17 @@ a.btn:focus-visible,
   background: transparent;
   border-bottom: 1px solid transparent;
   transition:
+    transform 0.34s var(--ease-out-expo),
     background-color 0.32s var(--ease-standard),
     backdrop-filter 0.32s var(--ease-standard),
     border-color 0.32s var(--ease-standard),
     box-shadow 0.32s var(--ease-standard),
     height 0.32s var(--ease-standard);
+}
+
+.site-header.is-hidden {
+  transform: translateY(-100%);
+  pointer-events: none;
 }
 
 .site-header.is-scrolled {
