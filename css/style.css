@@ -2526,11 +2526,312 @@ body.header-scrolled .mobile-drawer,
 }
 
 /* ==========================================================================
-   7. SECTION 04 – INTERACTIVE SCHOOL ERP FEATURES (DARK STORYTELLING)
+   6B. SECTION 03B – THE EDUPULZ ADVANTAGE (STACKED CARD DECK)
+   ========================================================================== */
+.advantage-section {
+  background: #FFFFFF;
+  padding-block: clamp(48px, 5.5vw, 76px);
+  overflow: hidden;
+}
+
+.advantage-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+  align-items: center;
+  gap: clamp(36px, 5vw, 72px);
+}
+
+.adv-deck-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 26px 24px 44px;
+  border-radius: 28px;
+  background-image: radial-gradient(rgba(50, 82, 152, 0.16) 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+}
+
+.adv-deck {
+  position: relative;
+  width: 356px;
+  max-width: 100%;
+  height: 436px;
+}
+
+.adv-deck-card {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 28px 26px 24px;
+  border-radius: 28px;
+  color: #FFFFFF;
+  box-shadow:
+    0 24px 48px -14px rgba(15, 29, 64, 0.28),
+    0 6px 16px rgba(15, 29, 64, 0.12);
+  transition:
+    transform 0.48s var(--ease-out-expo),
+    opacity 0.36s ease,
+    box-shadow 0.36s ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Fanned Stack Positions (0 = front, 1..5 = fanned behind to the right) */
+.adv-deck-card[data-deck-pos="0"] {
+  z-index: 6;
+  transform: translate(0px, 0px) rotate(0deg) scale(1);
+  opacity: 1;
+  cursor: default;
+}
+
+.adv-deck-card[data-deck-pos="1"] {
+  z-index: 5;
+  transform: translate(54px, 14px) rotate(4.5deg) scale(0.95);
+  opacity: 0.98;
+}
+
+.adv-deck-card[data-deck-pos="2"] {
+  z-index: 4;
+  transform: translate(102px, 28px) rotate(9deg) scale(0.9);
+  opacity: 0.96;
+}
+
+.adv-deck-card[data-deck-pos="3"] {
+  z-index: 3;
+  transform: translate(144px, 42px) rotate(13.5deg) scale(0.85);
+  opacity: 0.92;
+}
+
+.adv-deck-card[data-deck-pos="4"] {
+  z-index: 2;
+  transform: translate(168px, 50px) rotate(16deg) scale(0.81);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.adv-deck-card[data-deck-pos="5"] {
+  z-index: 1;
+  transform: translate(-18px, 8px) rotate(-3deg) scale(0.92);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Card Color Themes */
+.adv-theme-indigo { background: linear-gradient(155deg, #6E6AC8 0%, #5854B8 100%); }
+.adv-theme-sky    { background: linear-gradient(155deg, #6EB2E6 0%, #539AD4 100%); }
+.adv-theme-coral  { background: linear-gradient(155deg, #E26B74 0%, #D43A2A 100%); }
+.adv-theme-amber  { background: linear-gradient(155deg, #E3A06A 0%, #D38347 100%); }
+.adv-theme-teal   { background: linear-gradient(155deg, #32A184 0%, #12805C 100%); }
+.adv-theme-navy   { background: linear-gradient(155deg, #4364B0 0%, #26427E 100%); }
+
+.adv-deck-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.adv-deck-icon,
+.adv-deck-num {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+}
+
+.adv-deck-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.adv-deck-num {
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-weight: 800;
+}
+
+.adv-deck-body {
+  margin-block: auto;
+  padding-block: 14px 12px;
+}
+
+.adv-deck-kicker {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.88);
+  margin-bottom: 8px;
+}
+
+.adv-deck-body h3 {
+  font-family: var(--font-display);
+  font-size: 1.82rem;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: #FFFFFF;
+  margin-bottom: 12px;
+}
+
+.adv-deck-body p {
+  font-size: 1.04rem;
+  line-height: 1.58;
+  color: rgba(255, 255, 255, 0.94);
+}
+
+.adv-deck-btn {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 20px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  color: var(--ink-navy);
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+  font-weight: 700;
+  box-shadow: 0 8px 18px rgba(13, 24, 46, 0.14);
+  transition: transform 0.22s ease, background-color 0.22s ease;
+  cursor: pointer;
+}
+
+.adv-deck-btn:hover {
+  transform: translateY(-2px);
+  background: #F4F8FF;
+}
+
+.advantage-copy {
+  max-width: 540px;
+}
+
+@media (max-width: 1140px) {
+  .advantage-split {
+    grid-template-columns: 1fr;
+  }
+
+  .advantage-copy {
+    order: -1;
+    max-width: 680px;
+  }
+
+  .adv-deck-stage {
+    justify-content: center;
+    padding: 20px 16px 40px;
+  }
+
+  .adv-deck {
+    width: 300px;
+    height: 412px;
+  }
+
+  .adv-deck-card {
+    padding: 22px 20px 20px;
+    border-radius: 24px;
+  }
+
+  .adv-deck-body h3 {
+    font-size: 1.5rem;
+  }
+
+  .adv-deck-body p {
+    font-size: 0.96rem;
+  }
+
+  .adv-deck-card[data-deck-pos="1"] {
+    transform: translate(26px, 10px) rotate(3.5deg) scale(0.95);
+  }
+
+  .adv-deck-card[data-deck-pos="2"] {
+    transform: translate(48px, 20px) rotate(7deg) scale(0.9);
+  }
+
+  .adv-deck-card[data-deck-pos="3"] {
+    transform: translate(66px, 30px) rotate(10deg) scale(0.85);
+  }
+}
+
+@media (max-width: 720px) {
+  .adv-deck-stage {
+    padding: 16px 0 32px;
+    overflow: hidden;
+  }
+
+  .adv-deck {
+    width: min(272px, calc(100% - 34px));
+    height: 392px;
+  }
+
+  .adv-deck-card {
+    padding: 20px 18px 18px;
+    border-radius: 22px;
+  }
+
+  .adv-deck-body h3 {
+    font-size: 1.42rem;
+  }
+
+  .adv-deck-body p {
+    font-size: 0.94rem;
+  }
+
+  .adv-deck-card[data-deck-pos="1"] {
+    transform: translate(12px, 8px) rotate(2deg) scale(0.96);
+  }
+
+  .adv-deck-card[data-deck-pos="2"] {
+    transform: translate(22px, 16px) rotate(4deg) scale(0.92);
+  }
+
+  .adv-deck-card[data-deck-pos="3"] {
+    transform: translate(30px, 24px) rotate(6deg) scale(0.88);
+  }
+}
+
+@media (max-width: 420px) {
+  .adv-deck {
+    width: min(244px, calc(100% - 22px));
+    height: 376px;
+  }
+
+  .adv-deck-card {
+    padding: 18px 16px;
+  }
+
+  .adv-deck-body h3 {
+    font-size: 1.28rem;
+  }
+
+  .adv-deck-body p {
+    font-size: 0.88rem;
+  }
+
+  .adv-deck-card[data-deck-pos="1"] {
+    transform: translate(8px, 6px) rotate(1.5deg) scale(0.96);
+  }
+
+  .adv-deck-card[data-deck-pos="2"] {
+    transform: translate(14px, 12px) rotate(3deg) scale(0.92);
+  }
+
+  .adv-deck-card[data-deck-pos="3"] {
+    transform: translate(20px, 18px) rotate(4.5deg) scale(0.88);
+  }
+}
+
+/* ==========================================================================
+   7. SECTION 04 – INTERACTIVE SCHOOL ERP FEATURES (STORYTELLING)
    ========================================================================== */
 .features-story-section {
   position: relative;
-  background-color: #050608;
+  background: linear-gradient(160deg, #152750 0%, #1B3163 55%, #162954 100%);
   color: #F8FAFC;
   padding-block: 0;
 }
@@ -2562,8 +2863,8 @@ body.header-scrolled .mobile-drawer,
   inset: 0;
   pointer-events: none;
   background:
-    radial-gradient(900px 520px at 22% 45%, rgba(50, 82, 152, 0.14), transparent 70%),
-    radial-gradient(600px 420px at 85% 20%, rgba(212, 58, 42, 0.05), transparent 70%);
+    radial-gradient(900px 520px at 22% 45%, rgba(90, 141, 238, 0.18), transparent 70%),
+    radial-gradient(600px 420px at 85% 20%, rgba(212, 58, 42, 0.08), transparent 70%);
 }
 
 .features-story-intro {
@@ -2583,6 +2884,14 @@ body.header-scrolled .mobile-drawer,
 }
 
 .section-title-light {
+  color: #FFFFFF;
+}
+
+.features-story-section .eyebrow-dark {
+  color: #9CC0FF;
+}
+
+.features-story-section .section-title-light {
   color: #FFFFFF;
 }
 
@@ -2612,7 +2921,7 @@ body.header-scrolled .mobile-drawer,
   width: 390px;
   height: 520px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(50, 82, 152, 0.42) 0%, rgba(50, 82, 152, 0.12) 48%, transparent 74%);
+  background: radial-gradient(circle, rgba(90, 141, 238, 0.34) 0%, rgba(50, 82, 152, 0.14) 48%, transparent 74%);
   filter: blur(42px);
   pointer-events: none;
   z-index: 0;
@@ -2627,8 +2936,8 @@ body.header-scrolled .mobile-drawer,
   border-radius: 48px;
   background: linear-gradient(145deg, #3A4254 0%, #1B202B 45%, #2D3444 100%);
   box-shadow:
-    0 36px 80px -16px rgba(0, 0, 0, 0.85),
-    0 0 0 1px rgba(255, 255, 255, 0.14),
+    0 34px 72px -16px rgba(8, 16, 36, 0.62),
+    0 0 0 1px rgba(255, 255, 255, 0.18),
     inset 0 1px 2px rgba(255, 255, 255, 0.24);
 }
 
@@ -3359,7 +3668,7 @@ body.header-scrolled .mobile-drawer,
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #82A8F8;
+  color: #9CC0FF;
 }
 
 .story-eyebrow::before {
@@ -3383,7 +3692,7 @@ body.header-scrolled .mobile-drawer,
 .story-desc {
   font-size: clamp(0.98rem, 1.18vw, 1.08rem);
   line-height: 1.68;
-  color: #A3B2C7;
+  color: #D8E4F8;
   margin-bottom: 20px;
 }
 
@@ -3398,7 +3707,7 @@ body.header-scrolled .mobile-drawer,
   padding-left: 28px;
   font-size: 0.94rem;
   line-height: 1.5;
-  color: #DCE5F2;
+  color: #F0F5FD;
   font-weight: 500;
 }
 
@@ -3410,8 +3719,8 @@ body.header-scrolled .mobile-drawer,
   width: 19px;
   height: 19px;
   border-radius: 50%;
-  background: rgba(90, 141, 238, 0.18);
-  border: 1px solid rgba(130, 168, 248, 0.5);
+  background: rgba(156, 192, 255, 0.2);
+  border: 1px solid rgba(156, 192, 255, 0.55);
 }
 
 .story-points-list li::after {
@@ -3421,8 +3730,8 @@ body.header-scrolled .mobile-drawer,
   top: 8px;
   width: 9px;
   height: 5px;
-  border-left: 1.8px solid #82A8F8;
-  border-bottom: 1.8px solid #82A8F8;
+  border-left: 1.8px solid #9CC0FF;
+  border-bottom: 1.8px solid #9CC0FF;
   transform: rotate(-45deg);
 }
 
@@ -3473,9 +3782,9 @@ body.header-scrolled .mobile-drawer,
    8. SECTION 05 – BENEFITS OF SCHOOL ERP (EDITORIAL NUMBERED LIST)
    ========================================================================== */
 .benefits-section {
-  background-color: #090A0D;
+  background: linear-gradient(160deg, #152750 0%, #1B3163 55%, #162954 100%);
   color: #F8FAFC;
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .benefits-header-row {
@@ -3487,7 +3796,7 @@ body.header-scrolled .mobile-drawer,
 }
 
 .benefits-eyebrow {
-  color: #82A8F8;
+  color: #9CC0FF;
 }
 
 .benefits-title {
@@ -3499,13 +3808,13 @@ body.header-scrolled .mobile-drawer,
 .benefits-lead {
   font-size: clamp(0.98rem, 1.15vw, 1.08rem);
   line-height: 1.65;
-  color: #94A3B8;
+  color: #D8E4F8;
   max-width: 44ch;
   padding-bottom: 6px;
 }
 
 .benefits-list {
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .benefit-row {
@@ -3515,13 +3824,13 @@ body.header-scrolled .mobile-drawer,
   gap: 14px 32px;
   padding-block: clamp(24px, 3vw, 34px);
   padding-inline: 10px;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
   transition: background-color 0.25s ease, border-color 0.25s ease;
 }
 
 .benefit-row:hover {
-  background-color: rgba(255, 255, 255, 0.02);
-  border-top-color: rgba(255, 255, 255, 0.24);
+  background-color: rgba(255, 255, 255, 0.04);
+  border-top-color: rgba(255, 255, 255, 0.28);
 }
 
 .benefit-num {
@@ -3529,7 +3838,7 @@ body.header-scrolled .mobile-drawer,
   font-size: 0.86rem;
   font-weight: 700;
   letter-spacing: 0.06em;
-  color: #D43A2A;
+  color: #FF7A6B;
 }
 
 .benefit-title {
@@ -3547,7 +3856,7 @@ body.header-scrolled .mobile-drawer,
 
 .benefit-desc {
   font-size: 0.95rem;
-  color: #94A3B8;
+  color: #D8E4F8;
   line-height: 1.6;
 }
 
@@ -4204,9 +4513,9 @@ body.header-scrolled .mobile-drawer,
   position: relative;
   padding-block: clamp(64px, 7.5vw, 96px);
   background:
-    radial-gradient(720px 360px at 84% 20%, rgba(50, 82, 152, 0.22), transparent 68%),
-    #090A0D;
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
+    radial-gradient(720px 360px at 84% 20%, rgba(90, 141, 238, 0.22), transparent 68%),
+    linear-gradient(160deg, #152750 0%, #1B3163 55%, #162954 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
   overflow: hidden;
 }
 
@@ -4250,7 +4559,7 @@ body.header-scrolled .mobile-drawer,
 .cta-description {
   font-size: clamp(0.98rem, 1.18vw, 1.08rem);
   line-height: 1.68;
-  color: #94A3B8;
+  color: #D8E4F8;
   margin-bottom: 0;
 }
 
@@ -5254,21 +5563,21 @@ html.js .reveal-up.is-visible {
     flex-shrink: 0;
     padding: 8px 15px;
     border-radius: 10px;
-    background: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
     font-family: var(--font-display);
     font-size: 0.78rem;
     font-weight: 600;
-    color: #94A3B8;
+    color: #DCE6F7;
     white-space: nowrap;
     transition: background-color 0.22s ease, border-color 0.22s ease, color 0.22s ease;
   }
 
   .mobile-feature-tab.is-active {
     background: var(--brand-blue);
-    border-color: #5A8DEE;
+    border-color: #6B9BFF;
     color: #FFFFFF;
-    box-shadow: 0 6px 18px -4px rgba(50, 82, 152, 0.55);
+    box-shadow: 0 6px 18px -4px rgba(10, 22, 50, 0.45);
   }
 
   .story-phone-column {
@@ -5299,8 +5608,8 @@ html.js .reveal-up.is-visible {
   .story-chapters-stage {
     order: 4;
     min-height: 0;
-    background: rgba(255, 255, 255, 0.035);
-    border: 1px solid rgba(255, 255, 255, 0.09);
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.14);
     border-radius: 20px;
     padding: 22px 20px;
   }

@@ -575,14 +575,14 @@
 }
 
 /* --------------------------------------------------------------------------
-   3. SECTION 03 – CORE VALUES (DARK BACKGROUND)
+   3. SECTION 03 – CORE VALUES (BRAND-NAVY DARK BACKGROUND)
    -------------------------------------------------------------------------- */
 .values-section {
   position: relative;
   background:
-    radial-gradient(70% 60% at 85% 15%, rgba(50, 82, 152, 0.24) 0%, rgba(5, 6, 8, 0) 70%),
-    radial-gradient(60% 55% at 15% 85%, rgba(212, 58, 42, 0.12) 0%, rgba(5, 6, 8, 0) 70%),
-    #070B14;
+    radial-gradient(70% 60% at 85% 15%, rgba(90, 141, 238, 0.22) 0%, transparent 70%),
+    radial-gradient(60% 55% at 15% 85%, rgba(212, 58, 42, 0.08) 0%, transparent 70%),
+    linear-gradient(160deg, #152750 0%, #1B3163 55%, #162954 100%);
   color: #F8FAFC;
   padding-block: clamp(56px, 6vw, 88px);
 }
@@ -593,7 +593,7 @@
 }
 
 .values-section .eyebrow {
-  color: #93BDF9;
+  color: #9CC0FF;
 }
 
 .values-section .section-title {
@@ -601,7 +601,7 @@
 }
 
 .values-section .section-lead {
-  color: rgba(226, 232, 240, 0.82);
+  color: #D8E4F8;
 }
 
 .values-grid {
@@ -615,9 +615,9 @@
   min-height: 210px;
   padding: 32px 28px;
   border-radius: var(--radius-lg);
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.11);
-  box-shadow: 0 20px 44px -16px rgba(0, 0, 0, 0.55);
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 20px 44px -16px rgba(8, 16, 36, 0.45);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -632,15 +632,15 @@
 }
 
 .value-card--tinted {
-  background: rgba(50, 82, 152, 0.12);
+  background: rgba(90, 141, 238, 0.16);
 }
 
 .value-card:hover,
 .value-card:focus-within {
   transform: translateY(-6px);
-  background: rgba(255, 255, 255, 0.07);
-  border-color: rgba(132, 184, 255, 0.45);
-  box-shadow: 0 26px 56px -14px rgba(0, 0, 0, 0.65);
+  background: rgba(255, 255, 255, 0.11);
+  border-color: rgba(156, 192, 255, 0.5);
+  box-shadow: 0 26px 56px -14px rgba(8, 16, 36, 0.55);
 }
 
 .value-card h3 {
@@ -655,7 +655,7 @@
 .value-card:hover h3,
 .value-card:focus-within h3 {
   margin-bottom: 12px;
-  color: #93BDF9;
+  color: #9CC0FF;
 }
 
 .value-desc-wrap {
@@ -680,7 +680,7 @@
   overflow: hidden;
   font-size: 0.96rem;
   line-height: 1.65;
-  color: rgba(226, 232, 240, 0.86);
+  color: #E2EBF8;
 }
 
 @media (hover: none) {

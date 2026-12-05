@@ -534,9 +534,9 @@
 
 /* Editorial Card Themes */
 .erp-arc-dark {
-  background: linear-gradient(155deg, #1E2430 0%, #121722 100%);
+  background: linear-gradient(160deg, #152750 0%, #1B3163 55%, #162954 100%);
   color: #FFFFFF;
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(156, 192, 255, 0.22);
 }
 
 .erp-arc-white {

@@ -1510,4 +1510,37 @@
       }
     });
   }
+
+  /* ------------------------------------------------------------------------
+     17. THE EDUPULZ ADVANTAGE – INTERACTIVE CARD DECK
+     ------------------------------------------------------------------------ */
+  const deckCards = Array.from(document.querySelectorAll('#adv-deck .adv-deck-card'));
+  if (deckCards.length) {
+    let activeIdx = 0;
+    const total = deckCards.length;
+
+    const renderDeck = () => {
+      deckCards.forEach((card, idx) => {
+        const pos = (idx - activeIdx + total) % total;
+        card.setAttribute('data-deck-pos', String(pos));
+      });
+    };
+
+    deckCards.forEach((card, idx) => {
+      const nextBtn = card.querySelector('[data-deck-next]');
+      if (nextBtn) {
+        nextBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          activeIdx = (activeIdx + 1) % total;
+          renderDeck();
+        });
+      }
+      card.addEventListener('click', () => {
+        if (idx !== activeIdx) {
+          activeIdx = idx;
+          renderDeck();
+        }
+      });
+    });
+  }
 })();

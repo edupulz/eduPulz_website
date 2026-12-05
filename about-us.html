@@ -1063,36 +1063,6 @@
           }
         });
       });
-
-      const deckCards = Array.from(document.querySelectorAll('#adv-deck .adv-deck-card'));
-      if (deckCards.length) {
-        let activeIdx = 0;
-        const total = deckCards.length;
-
-        const renderDeck = function () {
-          deckCards.forEach(function (card, idx) {
-            const pos = (idx - activeIdx + total) % total;
-            card.setAttribute('data-deck-pos', String(pos));
-          });
-        };
-
-        deckCards.forEach(function (card, idx) {
-          const nextBtn = card.querySelector('[data-deck-next]');
-          if (nextBtn) {
-            nextBtn.addEventListener('click', function (e) {
-              e.stopPropagation();
-              activeIdx = (activeIdx + 1) % total;
-              renderDeck();
-            });
-          }
-          card.addEventListener('click', function () {
-            if (idx !== activeIdx) {
-              activeIdx = idx;
-              renderDeck();
-            }
-          });
-        });
-      }
     });
   </script>
 </body>

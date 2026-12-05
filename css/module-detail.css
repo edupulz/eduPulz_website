@@ -249,7 +249,7 @@
 .mod-preview-card {
   padding: 30px 28px;
   border-radius: 24px;
-  background: linear-gradient(155deg, #0D182E 0%, #182C59 100%);
+  background: linear-gradient(160deg, #152750 0%, #1B3163 55%, #162954 100%);
   color: #FFFFFF;
   box-shadow: var(--shadow-lg);
 }
